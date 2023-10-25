@@ -9,4 +9,4 @@ You can use the sidebar to navigate.
 * **Ali Çavuş** `201911019`
 * **Çağdaş Terzi** `202111409`
 * **Rıfathan Taşlı** `201911062`
-* **Yağan Soykan**
+* **Yağan Soykan** `201911057`
