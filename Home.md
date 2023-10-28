@@ -5,8 +5,8 @@ You can use the sidebar to navigate.
 ***
 
 ## Group Members
-* **Ali Çavuş** `201911019`
-* **Aylin Akyol** `201911004` 
-* **Çağdaş Terzi** `202111409`
-* **Rıfathan Taşlı** `201911062`
-* **Yağan Soykan** `201911057`
+* [**Ali Çavuş**](https://github.com/AliCavuss) `201911019`
+* [**Aylin Akyol**](https://github.com/aylinakyol) `201911004`
+* [**Çağdaş Terzi**](https://github.com/cagdasterzi) `202111409`
+* [**Rıfathan Taşlı**](https://github.com/Rifattasli) `201911062`
+* [**Yağan Soykan**](https://github.com/yagan9) `201911057`
