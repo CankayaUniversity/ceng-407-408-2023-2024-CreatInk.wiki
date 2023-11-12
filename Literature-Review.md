@@ -108,33 +108,33 @@ React Native'de PencilKit'i kullanmak biraz daha fazla çaba gerektirse de, mobi
 
 **[ENG]**
 
-Load the image: Read the image using OpenCV’s imread function and store it in a variable.
+**Load the image:** Read the image using OpenCV’s imread function and store it in a variable.
 
-Convert the image to grayscale (optional): If desired, convert the image to grayscale using OpenCV’s cvtColor function. This step is useful if you want to apply sharpening to the grayscale version of the image.
+**Convert the image to grayscale (optional):** If desired, convert the image to grayscale using OpenCV’s cvtColor function. This step is useful if you want to apply sharpening to the grayscale version of the image.
 
-Create a sharpening filter/kernel: Define a kernel, which is a small matrix of values, that highlights edges and fine details. Common sharpening kernels include Laplacian, Unsharp Masking, or High Pass filters.
+**Create a sharpening filter/kernel:** Define a kernel, which is a small matrix of values, that highlights edges and fine details. Common sharpening kernels include Laplacian, Unsharp Masking, or High Pass filters.
 
-Apply the sharpening filter: Use OpenCV’s filter2D function to apply the sharpening kernel to the image. The filter2D function convolves the kernel with each pixel of the image, enhancing the edges and details.
+**Apply the sharpening filter:** Use OpenCV’s filter2D function to apply the sharpening kernel to the image. The filter2D function convolves the kernel with each pixel of the image, enhancing the edges and details.
 
-Adjust the sharpening strength: You can control the strength of the sharpening effect by adjusting the values in the kernel. Higher values increase the emphasis on edges, while lower values yield a milder sharpening effect.
+**Adjust the sharpening strength:** You can control the strength of the sharpening effect by adjusting the values in the kernel. Higher values increase the emphasis on edges, while lower values yield a milder sharpening effect.
 
-Display the original and sharpened images: Use OpenCV’s imshow function to display the original and sharpened images side by side. You can also save the sharpened image to a file using the imwrite function.
+**Display the original and sharpened images:** Use OpenCV’s imshow function to display the original and sharpened images side by side. You can also save the sharpened image to a file using the imwrite function.
 
 
 **[TR]**
 İşte görüntü netleştirmenin nasıl çalıştığına dair genel bir bakış
 
-Görüntüyü yükle: Opencv'nin imread işlevini kullanarak görüntüyü okuyun ve bir değişkende saklayın.
+**Görüntüyü yükle:** Opencv'nin imread işlevini kullanarak görüntüyü okuyun ve bir değişkende saklayın.
 
-Görüntüyü gri tonlamaya dönüştürme (isteğe bağlı): İstenirse, opencv'nin cvtColor işlevini kullanarak görüntüyü gri tonlamaya dönüştürün. Görüntünün gri tonlamalı sürümüne keskinleştirme uygulamak istiyorsanız bu adım kullanışlıdır.
+**Görüntüyü gri tonlamaya dönüştürme (isteğe bağlı):** İstenirse, opencv'nin cvtColor işlevini kullanarak görüntüyü gri tonlamaya dönüştürün. Görüntünün gri tonlamalı sürümüne keskinleştirme uygulamak istiyorsanız bu adım kullanışlıdır.
 
-Keskinleştirme filtresi / çekirdeği oluşturma: Kenarları ve ince ayrıntıları vurgulayan küçük bir değerler matrisi olan bir çekirdek tanımlayın. Yaygın bileme çekirdekleri arasında Laplacian, Keskin Olmayan Maskeleme veya Yüksek Geçiren filtreler bulunur.
+**Keskinleştirme filtresi / çekirdeği oluşturma:** Kenarları ve ince ayrıntıları vurgulayan küçük bir değerler matrisi olan bir çekirdek tanımlayın. Yaygın bileme çekirdekleri arasında Laplacian, Keskin Olmayan Maskeleme veya Yüksek Geçiren filtreler bulunur.
 
-Keskinleştirme filtresini uygulama: Keskinleştirme çekirdeğini görüntüye uygulamak için opencv'nin filter2D işlevini kullanın. filter2D işlevi, görüntünün her pikseliyle çekirdeği bükerek kenarları ve ayrıntıları geliştirir.
+**Keskinleştirme filtresini uygulama:** Keskinleştirme çekirdeğini görüntüye uygulamak için opencv'nin filter2D işlevini kullanın. filter2D işlevi, görüntünün her pikseliyle çekirdeği bükerek kenarları ve ayrıntıları geliştirir.
 
-Keskinleştirme gücünü ayarlama: Çekirdekteki değerleri ayarlayarak keskinleştirme etkisinin gücünü kontrol edebilirsiniz. Daha yüksek değerler kenarlara yapılan vurguyu artırırken, daha düşük değerler daha hafif bir keskinleştirme etkisi sağlar.
+**Keskinleştirme gücünü ayarlama:** Çekirdekteki değerleri ayarlayarak keskinleştirme etkisinin gücünü kontrol edebilirsiniz. Daha yüksek değerler kenarlara yapılan vurguyu artırırken, daha düşük değerler daha hafif bir keskinleştirme etkisi sağlar.
 
-Orijinal ve bilenmiş görüntüleri görüntüleme: Orijinal ve bilenmiş görüntüleri yan yana görüntülemek için opencv'nin imshow işlevini kullanın. Keskinleştirilmiş görüntüyü imwrite işlevini kullanarak bir dosyaya da kaydedebilirsiniz.
+**Orijinal ve bilenmiş görüntüleri görüntüleme:** Orijinal ve bilenmiş görüntüleri yan yana görüntülemek için opencv'nin imshow işlevini kullanın. Keskinleştirilmiş görüntüyü imwrite işlevini kullanarak bir dosyaya da kaydedebilirsiniz.
 
 
 ## Computational Methods for Shape Manipulation
@@ -245,99 +245,91 @@ You can also upload your own sketches to the app to see whether your pen skills 
 
 A Viewer Mode: The viewer mode is where users can see what their tattoos look like when they put them on their bodies before buying them. In this mode, users can also edit their chosen design’s size, color, and other details before purchasing.
 
- An Edit Mode: This mode enables users to edit their chosen designs to customize them according to their liking before making any purchases. They can change colors and add effects such as glow or shadow, making the designs look more attractive and realistic when viewed through an AR app.
+An Edit Mode: This mode enables users to edit their chosen designs to customize them according to their liking before making any purchases. They can change colors and add effects such as glow or shadow, making the designs look more attractive and realistic when viewed through an AR app.
 
- Tattoo Design: The tattoo app should have a range of design options through which the users can create or edit tattoo designs as per their preferences. The users can choose any type of tattoo such as tribal tattoos, Celtic tattoos, Japanese tattoos, Chinese tattoos, or any other popular tattoo design that suits your personality and taste.
+Tattoo Design: The tattoo app should have a range of design options through which the users can create or edit tattoo designs as per their preferences. The users can choose any type of tattoo such as tribal tattoos, Celtic tattoos, Japanese tattoos, Chinese tattoos, or any other popular tattoo design that suits your personality and taste.
 
- Ink Mode: The ink mode feature of the AR Tattoo App allows you to create custom tattoos from scratch. All you need to do is press the “New” button and then choose the size and shape of your tattoo. Once you have selected these things, you can choose what color ink you would like on your tattoo and how much detail you want on it. You also have the option to add shading or even change the angle at which you view your design. After these choices, press “Create” and wait for your creation to appear on screen!
+Ink Mode: The ink mode feature of the AR Tattoo App allows you to create custom tattoos from scratch. All you need to do is press the “New” button and then choose the size and shape of your tattoo. Once you have selected these things, you can choose what color ink you would like on your tattoo and how much detail you want on it. You also have the option to add shading or even change the angle at which you view your design. After these choices, press “Create” and wait for your creation to appear on screen!
 
- Social Media Sharing: An interactive platform for sharing your experience with others online. This can help build brand awareness for both customers and the business itself.
+Social Media Sharing: An interactive platform for sharing your experience with others online. This can help build brand awareness for both customers and the business itself.
 
 
 
-[TR]Uygulama, pikselleri teninize gerçek zamanlı olarak yerleştiren akıllı telefonla çalışan artırılmış gerçekliğin otomatik büyüsü aracılığıyla sanal olarak deneyebileceğiniz, farklı dövme sanatçılarının tasarımlarından oluşan bir seçki içerir.
+**[TR]** Uygulama, pikselleri teninize gerçek zamanlı olarak yerleştiren akıllı telefonla çalışan artırılmış gerçekliğin otomatik büyüsü aracılığıyla sanal olarak deneyebileceğiniz, farklı dövme sanatçılarının tasarımlarından oluşan bir seçki içerir.
 
 Ayrıca kalem becerilerinizin, kişinizde kalıcı bir iz bırakmayı hak edecek kadar keskin olup olmadığını görmek için kendi çizimlerinizi de uygulamaya yükleyebilirsiniz. Kullanıcılara sağladığı bazı önemli özellikler:
 
- Görüntüleyici Modu: Görüntüleyici modu, kullanıcıların dövmeleri satın almadan önce vücutlarına koyduklarında nasıl göründüğünü görebilecekleri yerdir. Bu modda kullanıcılar, satın almadan önce seçtikleri tasarımın boyutunu, rengini ve diğer ayrıntılarını da düzenleyebilirler.
+Görüntüleyici Modu: Görüntüleyici modu, kullanıcıların dövmeleri satın almadan önce vücutlarına koyduklarında nasıl göründüğünü görebilecekleri yerdir. Bu modda kullanıcılar, satın almadan önce seçtikleri tasarımın boyutunu, rengini ve diğer ayrıntılarını da düzenleyebilirler.
 
- Düzenleme Modu: Bu mod, kullanıcıların herhangi bir satın alma işlemi yapmadan önce seçtikleri tasarımları kendi beğenilerine göre özelleştirmelerini sağlar. Renkleri değiştirebilir ve parlaklık veya gölge gibi efektler ekleyerek tasarımların AR uygulamasıyla görüntülendiğinde daha çekici ve gerçekçi görünmesini sağlayabilirler.
+Düzenleme Modu: Bu mod, kullanıcıların herhangi bir satın alma işlemi yapmadan önce seçtikleri tasarımları kendi beğenilerine göre özelleştirmelerini sağlar. Renkleri değiştirebilir ve parlaklık veya gölge gibi efektler ekleyerek tasarımların AR uygulamasıyla görüntülendiğinde daha çekici ve gerçekçi görünmesini sağlayabilirler.
 
- Dövme Tasarımı: Dövme uygulaması, kullanıcıların tercihlerine göre dövme tasarımları oluşturabileceği veya düzenleyebileceği bir dizi tasarım seçeneğine sahip olmalıdır. Kullanıcılar kabile dövmeleri, Kelt dövmeleri, Japon dövmeleri, Çin dövmeleri veya kişiliğinize ve zevkinize uygun diğer popüler dövme tasarımları gibi herhangi bir dövme türünü seçebilirler.
+Dövme Tasarımı: Dövme uygulaması, kullanıcıların tercihlerine göre dövme tasarımları oluşturabileceği veya düzenleyebileceği bir dizi tasarım seçeneğine sahip olmalıdır. Kullanıcılar kabile dövmeleri, Kelt dövmeleri, Japon dövmeleri, Çin dövmeleri veya kişiliğinize ve zevkinize uygun diğer popüler dövme tasarımları gibi herhangi bir dövme türünü seçebilirler.
 
- Mürekkep Modu: AR Tattoo Uygulamasının mürekkep modu özelliği, sıfırdan özel dövmeler oluşturmanıza olanak tanır. Tek yapmanız gereken “Yeni” butonuna basmak ve ardından dövmenizin boyutunu ve şeklini seçmek. Bunları seçtikten sonra dövmenizde hangi renk mürekkebin olmasını ve ne kadar detay olmasını istediğinizi seçebilirsiniz. Ayrıca gölge ekleme ve hatta tasarımınızı görüntülediğiniz açıyı değiştirme seçeneğiniz de vardır. Bu seçimlerden sonra “Oluştur”a basın ve oluşturduğunuz eserin ekranda görünmesini bekleyin!
+Mürekkep Modu: AR Tattoo Uygulamasının mürekkep modu özelliği, sıfırdan özel dövmeler oluşturmanıza olanak tanır. Tek yapmanız gereken “Yeni” butonuna basmak ve ardından dövmenizin boyutunu ve şeklini seçmek. Bunları seçtikten sonra dövmenizde hangi renk mürekkebin olmasını ve ne kadar detay olmasını istediğinizi seçebilirsiniz. Ayrıca gölge ekleme ve hatta tasarımınızı görüntülediğiniz açıyı değiştirme seçeneğiniz de vardır. Bu seçimlerden sonra “Oluştur”a basın ve oluşturduğunuz eserin ekranda görünmesini bekleyin!
 
- Sosyal Medya Paylaşımı: Deneyiminizi çevrimiçi olarak başkalarıyla paylaşmak için etkileşimli bir platform. Bu, hem müşteriler hem de işletmenin kendisi için marka bilinirliği oluşturmaya yardımcı olabilir.
+Sosyal Medya Paylaşımı: Deneyiminizi çevrimiçi olarak başkalarıyla paylaşmak için etkileşimli bir platform. Bu, hem müşteriler hem de işletmenin kendisi için marka bilinirliği oluşturmaya yardımcı olabilir.
 
 
-Adobe Photoshop
-[ENG]Adobe Photoshop provides a wide range of features for professional editing and graphic design. Here are some key features that Photoshop offers to users:
+## Adobe Photoshop
+**[ENG]** Adobe Photoshop provides a wide range of features for professional editing and graphic design. Here are some key features that Photoshop offers to users:
 
- Layers: Layers allow users to edit and adjust different elements separately, making designs more flexible and editable.
+Layers: Layers allow users to edit and adjust different elements separately, making designs more flexible and editable.
 
- Filters and Effects: Photoshop enables the application of various filters and effects to images, allowing users to change the appearance, perform color corrections, and add special effects.
+Filters and Effects: Photoshop enables the application of various filters and effects to images, allowing users to change the appearance, perform color corrections, and add special effects.
 
- Tools and Options: Photoshop offers a variety of tools and options, including text editing, drawing tools, paintbrushes, textures, gradients, and editing tools.
+Tools and Options: Photoshop offers a variety of tools and options, including text editing, drawing tools, paintbrushes, textures, gradients, and editing tools.
 
- Color Editing and Matching: Users can edit colors in images using features such as hue, saturation, and brightness adjustments. Photoshop also provides tools for color balancing and color correction.
+Color Editing and Matching: Users can edit colors in images using features such as hue, saturation, and brightness adjustments. Photoshop also provides tools for color balancing and color correction.
 
- Masking and Cutting: Photoshop provides tools for creating complex selections through masking. It also includes cutting tools for cropping and copying elements in images.
+Masking and Cutting: Photoshop provides tools for creating complex selections through masking. It also includes cutting tools for cropping and copying elements in images.
 
- Retouching and Healing Tools: Retouching tools in Photoshop allow users to fix blemishes, imperfections, or unwanted objects in photos. Content-aware features assist in seamless corrections.
+Retouching and Healing Tools: Retouching tools in Photoshop allow users to fix blemishes, imperfections, or unwanted objects in photos. Content-aware features assist in seamless corrections.
 
- 3D Support: Photoshop includes tools for 3D modeling and editing, catering to graphic designers and artists working with 3D content.
+3D Support: Photoshop includes tools for 3D modeling and editing, catering to graphic designers and artists working with 3D content.
 
 File Format Support: Photoshop supports various common file formats, allowing users to edit different types of media.
 
- Community and Educational Resources: Through Adobe Creative Cloud, Photoshop users can connect with other designers and content creators. Adobe also provides educational resources and online communities for learning.
+Community and Educational Resources: Through Adobe Creative Cloud, Photoshop users can connect with other designers and content creators. Adobe also provides educational resources and online communities for learning.
 
- Automation and Scripting: Photoshop allows users to automate tasks and create customizable scripts to streamline workflows.
+Automation and Scripting: Photoshop allows users to automate tasks and create customizable scripts to streamline workflows.
 
 These features have made Photoshop a popular tool among a diverse user base for professional editing, graphic design, and various creative projects.
 
-[TR]Adobe Photoshop, profesyonel düzenleme ve grafik tasarımı için kullanılan güçlü bir yazılım paketidir. Photoshop, birçok özellik sunarak kullanıcılara geniş bir yaratıcılık ve düzenleme aracı yelpazesi sunar. İşte Adobe Photoshop'un sağladığı bazı temel özellikler:
+**[TR]** Adobe Photoshop, profesyonel düzenleme ve grafik tasarımı için kullanılan güçlü bir yazılım paketidir. Photoshop, birçok özellik sunarak kullanıcılara geniş bir yaratıcılık ve düzenleme aracı yelpazesi sunar. İşte Adobe Photoshop'un sağladığı bazı temel özellikler:
 
- Katmanlar (Layers): Katmanlar, farklı öğeleri ayrı ayrı düzenleme ve ayarlama olanağı tanıyan temel bir özelliktir. Bu, tasarımları daha esnek ve düzenlenebilir hale getirir.
+Katmanlar (Layers): Katmanlar, farklı öğeleri ayrı ayrı düzenleme ve ayarlama olanağı tanıyan temel bir özelliktir. Bu, tasarımları daha esnek ve düzenlenebilir hale getirir.
 
- Filtreler ve Efektler: Photoshop, resimlere çeşitli filtreler ve efektler uygulama olanağı sağlar. Bu özellik sayesinde fotoğrafların görünümünü değiştirme, renk düzenleme ve özel efektler ekleyebilme imkanı elde edersiniz.
+Filtreler ve Efektler: Photoshop, resimlere çeşitli filtreler ve efektler uygulama olanağı sağlar. Bu özellik sayesinde fotoğrafların görünümünü değiştirme, renk düzenleme ve özel efektler ekleyebilme imkanı elde edersiniz.
 
- Araçlar ve Seçenekler: Photoshop, metin düzenleme, çizim araçları, boya fırçaları, dokular, lehçeler, düzenleme araçları ve daha birçok araç ve seçenek sunar.
+Araçlar ve Seçenekler: Photoshop, metin düzenleme, çizim araçları, boya fırçaları, dokular, lehçeler, düzenleme araçları ve daha birçok araç ve seçenek sunar.
 
- Renk Düzenleme ve Renk Uyumlaması: Renk tonu, doygunluk ve parlaklık gibi özelliklerle resimlerin renklerini düzenleme olanağı sağlar. Ayrıca renk dengeleme ve renk düzenleme araçları ile resimlerin renklerini ayarlama imkanı sunar.
+Renk Düzenleme ve Renk Uyumlaması: Renk tonu, doygunluk ve parlaklık gibi özelliklerle resimlerin renklerini düzenleme olanağı sağlar. Ayrıca renk dengeleme ve renk düzenleme araçları ile resimlerin renklerini ayarlama imkanı sunar.
 
- Maskeleme ve Kesim (Masking and Cutting): Photoshop, karmaşık seçimler oluşturmak için maskeleme araçları sağlar. Ayrıca, resimler üzerinde kesim ve kopyalama işlemleri için kesim araçları sunar.
+Maskeleme ve Kesim (Masking and Cutting): Photoshop, karmaşık seçimler oluşturmak için maskeleme araçları sağlar. Ayrıca, resimler üzerinde kesim ve kopyalama işlemleri için kesim araçları sunar.
 
- Retuş ve Onarım Araçları: Fotoğraflarda lekeleri, kusurları veya istenmeyen nesneleri düzeltmek için retuş araçları ve içerik farklılaştırma özellikleri sunar.
+Retuş ve Onarım Araçları: Fotoğraflarda lekeleri, kusurları veya istenmeyen nesneleri düzeltmek için retuş araçları ve içerik farklılaştırma özellikleri sunar.
 
- 3D Desteği: Photoshop, 3D modelleme ve düzenleme için araçlar içerir. Bu özellik, grafik tasarımcıların ve sanatçıların 3D içerikleri işlemelerine olanak tanır.
+3D Desteği: Photoshop, 3D modelleme ve düzenleme için araçlar içerir. Bu özellik, grafik tasarımcıların ve sanatçıların 3D içerikleri işlemelerine olanak tanır.
 
- Dosya Biçimleri Desteği: Photoshop, birçok yaygın dosya biçimini destekler ve bu sayede farklı medya türlerini düzenleyebilme imkanı sağlar.
+Dosya Biçimleri Desteği: Photoshop, birçok yaygın dosya biçimini destekler ve bu sayede farklı medya türlerini düzenleyebilme imkanı sağlar.
 
- Topluluk ve Eğitim Kaynakları: Adobe Creative Cloud aracılığıyla, Photoshop kullanıcıları, diğer tasarımcılar ve içerik oluşturucularla iletişim kurabilirler. Ayrıca, Adobe'nin kendi kaynakları ve çevrimiçi topluluklar aracılığıyla eğitim kaynaklarına erişim sağlanır.
+Topluluk ve Eğitim Kaynakları: Adobe Creative Cloud aracılığıyla, Photoshop kullanıcıları, diğer tasarımcılar ve içerik oluşturucularla iletişim kurabilirler. Ayrıca, Adobe'nin kendi kaynakları ve çevrimiçi topluluklar aracılığıyla eğitim kaynaklarına erişim sağlanır.
 
- Otomatik İşlemler ve Scripting: Photoshop, iş akışlarınızı hızlandırmak için otomatik işlemler ve özelleştirilebilir komut dosyaları oluşturma yeteneği sunar.
+Otomatik İşlemler ve Scripting: Photoshop, iş akışlarınızı hızlandırmak için otomatik işlemler ve özelleştirilebilir komut dosyaları oluşturma yeteneği sunar.
 
 Bu özellikler, Photoshop'u geniş bir kullanıcı kitlesi arasında popüler bir araç haline getirmiştir ve profesyonel düzenleme, grafik tasarımı ve diğer yaratıcı projeler için yaygın olarak kullanılmaktadır.
 
+***
 
-
-
-
-
-
-
-
-REFERENCES
-https://blog.logrocket.com/build-react-native-drawing-app-pencilkit/
-https://www.dovmemalzemesi.com/blog/icerik/10-dakikada-dovme-igneleri-hakkinda-her-sey
-https://www.researchgate.net/publication/281923358_Computational_Methods_for_Shape_Manipulation_in_generation_a_literature_review
-https://techcrunch.com/2016/04/06/inkhunter-is-an-ar-app-for-trying-tattoos-before-you-ink-indelibly/
-https://medium.com/brush-brushes-for-procreate/mastering-textures-in-procreate-a-beginners-guide-to-enhancing-your-digital-art-f9f81cea43a5
-https://tr.wikipedia.org/wiki/Anasayfa
-https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/
-https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm
-https://www.arcjournals.org/pdfs/ijirec/v6-i2/2.pdf
-http://www.ibrahimcayiroglu.com/Dokumanlar/GoruntuIsleme/Goruntu_Isleme_Ders_Notlari-2.Hafta.pdf
-
-
+## REFERENCES
+* https://blog.logrocket.com/build-react-native-drawing-app-pencilkit/
+* https://www.dovmemalzemesi.com/blog/icerik/10-dakikada-dovme-igneleri-hakkinda-her-sey
+* https://www.researchgate.net/publication/281923358_Computational_Methods_for_Shape_Manipulation_in_generation_a_literature_review
+* https://techcrunch.com/2016/04/06/inkhunter-is-an-ar-app-for-trying-tattoos-before-you-ink-indelibly/
+* https://medium.com/brush-brushes-for-procreate/mastering-textures-in-procreate-a-beginners-guide-to-enhancing-your-digital-art-f9f81cea43a5
+* https://tr.wikipedia.org/wiki/Anasayfa
+* https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/
+* https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm
+* https://www.arcjournals.org/pdfs/ijirec/v6-i2/2.pdf
+* http://www.ibrahimcayiroglu.com/Dokumanlar/GoruntuIsleme/Goruntu_Isleme_Ders_Notlari-2.Hafta.pdf
 
