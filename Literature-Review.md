@@ -51,12 +51,19 @@ React Native'de PencilKit'i kullanmak biraz daha fazla çaba gerektirse de, mobi
 **Şekli ve Yazıyı Tanımlamadaki Bazı Yöntemler:**
 
 **Histogram tabanlı:** Bu teknik, eğriliği veya yoğunluğu gibi bazı özellik değerlerinin histogramı ile şekli temsil eder.
+
 **Dönüşüm tabanlı:** Bu teknik, Fourier veya wavelet dönüşümü gibi bir dönüşüm uygulanarak elde edilen katsayı kümesi ile şekli temsil eder.
+
 **Graf tabanlı:** Bu teknik, düğümleri şeklin noktalarına ve kenarları noktalar arasındaki ilişkilere karşılık gelen bir grafikle şekli temsil eder.
+
 **2D görüntü tabanlı:** Bu teknik, şeklin 2D görüntülerinden çıkarılan momentler veya Fourier tanımlayıcıları gibi bir özellik kümesi ile şekli temsil eder.
+
 **Özellik tabanlı:** Bu teknik, şeklin eğriliği veya simetrisi gibi geometrisinin bir yönünü yakalayan bir özellik kümesi ile şekli temsil eder.
+
 **Geometri tabanlı:** Bu teknik, sınırını yaklaşık olarak temsil eden çizgiler veya daireler gibi geometrik temellerin bir kümesi ile şekli temsil eder.
+
 **Uzantı tabanlı:** Bu teknik, şekli daha yüksek boyutlu uzaylara genişleterek, örneğin bir 3D model kullanarak bir 2D şekli temsil eder.
+
 **Hacim tabanlı:** Bu teknik, şekli hacmi veya iç mekanın başka bir ölçüsü ile temsil eder.
 
 
