@@ -1,4 +1,4 @@
-## Abstract
+## Abstracta
 **[ENG]** Nowadays, many image applications are used in tattoo design and making. However, among these applications, there is no application whose only target is tattooing. We aimed to carry out a study for this purpose in our project. For this purpose, we aim to add and develop features only to facilitate tattoo design and work by using image processing with creatINK.
 
 **[TR]** Günümüzde dövme tasarımı ve yapımı aşamasında birçok görüntü uygulaması kullanılıyor. Fakat bu uygulamalar arasında sadece hedefi dövme olan bir uygulama bulunmuyor. Biz ise projemizde bu amaca yönelik bir çalışma yapmayı amaçladık. Bu amaç doğrultusunda creatINK ile görüntü işleme kullanarak sadece dövme tasarımı ve işlerin kolaylaştırılması adına özellikler eklemeyi ve geliştirmeyi hedefliyoruz.
