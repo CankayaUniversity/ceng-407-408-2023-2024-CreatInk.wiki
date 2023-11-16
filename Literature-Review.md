@@ -108,21 +108,21 @@ Combining React Native and Python for mobile geospatial applications provides a 
 
 ### Algorithms That We Can Possibly Use
 
-**Bresenham's Line Algorithm:** It is used in drawing a line between two points. It is an effective algorithm to determine each pixel position of the line through mathematical calculations.
+**Bresenham's Line Algorithm:** It is used in drawing a line between two points. It is an effective algorithm to determine each pixel position of the line through mathematical calculations. [9]
 
-**Bézier Curve Algorithm:** Nonlinear is a curve drawing algorithm used to mimic straight lines. It allows users to make more organic and free-form drawings.
+**Bézier Curve Algorithm:** Nonlinear is a curve drawing algorithm used to mimic straight lines. It allows users to make more organic and free-form drawings. [10]
 
-**Polygon Filling Algorithms:** The algorithms used for filling allow users to color the polygons they draw. Scanline filling and other similar algorithms can be found in this category.
+**Polygon Filling Algorithms:** The algorithms used for filling allow users to color the polygons they draw. Scanline filling and other similar algorithms can be found in this category. [8]
 
 **Path Simplification Algorithms:** It can be used to make the user's drawing less complicated. Especially if user drawings contain many points, these algorithms can create a similar drawing with a smaller number of representative points.
 
-**Boolean Operations for Shapes:** Algorithms that perform boolean operations such as union, intersection or difference between shapes offer users the freedom to create different shapes.
+**Boolean Operations for Shapes:** Algorithms that perform boolean operations such as union, intersection or difference between shapes offer users the freedom to create different shapes. [11] 
 
-**Geometric Transformation Algorithms:** Algorithms that apply geometric transformations such as scaling, rotation, shifting, etc. allow the user to place their design in any way they want.
+**Geometric Transformation Algorithms:** Algorithms that apply geometric transformations such as scaling, rotation, shifting, etc. allow the user to place their design in any way they want. [12]
 
-**Soft Shading Algorithms:** Soft shading is a type of graphics technique or algorithm used to add light and shadow effects to the surface of an object. Soft shading is generally used to achieve a more natural and realistic appearance. This technique involves a series of mathematical and algorithmic calculations used to smooth color transitions on the object's surface.
+**Soft Shading Algorithms:** Soft shading is a type of graphics technique or algorithm used to add light and shadow effects to the surface of an object. Soft shading is generally used to achieve a more natural and realistic appearance. This technique involves a series of mathematical and algorithmic calculations used to smooth color transitions on the object's surface. [13]
 
-**Color Transformation Algorithms:** These algorithms are mathematical operations that transform colors in one color space into colors in another color space. These transformations often enable switching between color spaces and allow colors to be translated into different forms of representation. Color transformations are often used in image processing, graphics programming, color analysis and other similar fields.
+**Color Transformation Algorithms:** These algorithms are mathematical operations that transform colors in one color space into colors in another color space. These transformations often enable switching between color spaces and allow colors to be translated into different forms of representation. Color transformations are often used in image processing, graphics programming, color analysis and other similar fields. [14]
 
 
 **Some examples of techniques for shape description:**
@@ -181,7 +181,14 @@ This categorization provides a clear overview of the mechanisms that are require
 [3.] https://www.researchgate.net/publication/281923358_Computational_Methods_for_Shape_Manipulation_in_generation_a_literature_review \
 [4.] https://techcrunch.com/2016/04/06/inkhunter-is-an-ar-app-for-trying-tattoos-before-you-ink-indelibly/ \
 [5.] https://medium.com/brush-brushes-for-procreate/mastering-textures-in-procreate-a-beginners-guide-to-enhancing-your-digital-art-f9f81cea43a5 \
-[6.] https://tr.wikipedia.org/wiki/Anasayfa \
-[7.] https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/ \
-[8.] https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm \
-[9.] https://www.linkedin.com/pulse/using-react-native-python-mobile-geospatial-uday-kumar-kammari/
+[6.] https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/ \
+[7.] https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm \
+[8.] https://www.linkedin.com/pulse/using-react-native-python-mobile-geospatial-uday-kumar-kammari/
+[9.]https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm#:~:text=Bresenham's%20line%20algorithm%20is%20a,straight%20line%20between%20two%20points.
+[10.] https://mmrndev.medium.com/understanding-b%C3%A9zier-curves-f6eaa0fa6c7d
+[11.] https://www.sketch.com/docs/designing/shapes/boolean-operations/
+[12.] https://www.sciencedirect.com/topics/computer-science/geometric-transformation
+[13.] https://academic-accelerator.com/encyclopedia/list-of-common-shading-algorithms
+[14.] https://www.scaler.com/topics/color-transforms-in-digital-image-processing/
+
+
