@@ -5,70 +5,21 @@
 
 
 ## Introduction
-**[ENG]** For an efficient and effective creatINK application, it is important that a useful interface where you can easily design a tattoo, and that the quality, shading and layers of the designed tattoo are clear.
+For an efficient and effective creatINK application, it is important that a useful interface where you can easily design a tattoo, and that the quality, shading and layers of the designed tattoo are clear.
 
 It is reported that it is mostly addressed to Millennials and the younger generation around the world. Applications similar to this image processing project have a worldwide annual industry market budget of $3 Billion.
 
 For this aim, there are some features that we are going to use and we have researched some information about these features. Such as; shape analysis and manipulation, sharpening blurry image, soft shading to look natural, creating intermediate colors with color conversion algorithm, Creating basic shapes and curves with the vector graphics algorithm. We are gonna apply these algorithms onto our project, so that we will provide these features.
 These researches we have made about image processing will serve us for this purpose.
 
-**[TR]** Verimli ve etkili bir creatINK uygulaması için, bir dövme tasarlamayı kolayca yapabileceğiniz kullanışlı bir arayüzün yanı sıra tasarlanan dövmenin kalitesi, tonlaması ve katmanları açık olmalıdır.
-
-Bu uygulamanın genellikle dünya genelinde genç nesillere hitap ettiği biliniyor. Bu görüntü işleme projesine benzer uygulamaların dünya çapındaki yıllık endüstri pazarı bütçesi 3 Milyar dolardır.
-
-Bu amaçla kullanacağımız bazı özellikler var ve bu özelliklerle ilgili bazı bilgileri araştırdık. Örneğin; Şekil analizi ve manipülasyonu, bulanık görüntüyü keskinleştirme, doğal görünmesi için yumuşak gölgeleme, renk dönüştürme algoritması ile ara renkler oluşturma, Vektör grafik algoritması ile temel şekiller ve eğriler oluşturma. Bu algoritmaları projemize uygulayacağız, böylece bu özellikleri sağlayacağız. Görüntü işleme konusunda yaptığımız bu araştırmalar bu amaca hizmet edecektir.
-
-
 ## Building a React Native drawing app with PencilKit
-**[ENG]** Apple’s PencilKit API is a software framework that allows developers to incorporate the features and functionality of the Apple Pencil into their own applications. PencilKit provides a range of tools and techniques for developers to enable users to draw, sketch, write, and annotate within their apps using the Apple Pencil.
+Apple’s PencilKit API is a software framework that allows developers to incorporate the features and functionality of the Apple Pencil into their own applications. PencilKit provides a range of tools and techniques for developers to enable users to draw, sketch, write, and annotate within their apps using the Apple Pencil.
 With features like stroke recognition, handwriting recognition, pressure sensitivity, and tilt detection, the PencilKit API enables a more natural and intuitive experience for users when creating digital drawings, notes, or other forms of hand-written content. PencilKit allows developers to customize the appearance and behavior of the Apple Pencil within their apps, including the type of strokes recognized, the thickness and opacity of lines, and the range of available colors and brushes.
 Although using PencilKit in React Native may require some additional effort, it can offer a valuable and engaging experience for users of mobile apps.
 
-**[TR]** Apple'ın PencilKit API'si, geliştiricilerin Apple Pencil'ın özelliklerini ve işlevlerini kendi uygulamalarına dahil etmelerine olanak tanıyan bir yazılım çerçevesidir. PencilKit, geliştiricilere, kullanıcıların Apple Pencil'ı kullanarak uygulamalarında çizim yapmasına, eskiz yapmasına, yazmasına ve açıklama eklemesine olanak tanıyan bir dizi araç ve teknik sağlar.
-Kontur tanıma, el yazısı tanıma, basınç hassasiyeti ve eğim algılama gibi özelliklerle PencilKit API, dijital çizimler, notlar veya elle yazılmış diğer içerik türlerini oluştururken kullanıcılara daha doğal ve sezgisel bir deneyim sağlar. PencilKit, geliştiricilerin, tanınan kontur türü, çizgilerin kalınlığı ve opaklığı ve mevcut renk ve fırça çeşitleri dahil olmak üzere Apple Pencil'ın görünümünü ve davranışını uygulamaları içinde özelleştirmesine olanak tanır.
-React Native'de PencilKit'i kullanmak biraz daha fazla çaba gerektirse de, mobil uygulama kullanıcıları için değerli ve ilgi çekici bir deneyim sunabilir.
 
 
 ## Algorithms That We Are Going to Use
-**[TR]**
-
-**Bresenham's Line Algorithm:** İki nokta arasındaki doğru çiziminde kullanılır. Matematiksel hesaplamalarla, doğrunun her bir piksel konumunu belirlemek için etkili bir algoritmadır.
-
-**Bézier Curve Algorithm:** Doğrusal olmayan, düz çizgileri taklit etmek için kullanılan bir eğri çizim algoritmasıdır. Kullanıcılara daha organik ve serbest formda çizimler yapma olanağı sağlar.
-
-**Polygon Filling Algorithms:** İçini doldurmak için kullanılan algoritmalar, kullanıcıların çizdikleri çokgenleri renklendirmelerine olanak tanır. Scanline doldurma ve diğer benzer algoritmalar bu kategoride bulunabilir.
-
-**Path Simplification Algorithms:** Kullanıcının çizimini daha az karmaşık hale getirmek için kullanılabilir. Özellikle kullanıcı çizimleri çok fazla nokta içeriyorsa, bu algoritmalar daha az sayıda temsil edici nokta ile benzer bir çizim oluşturabilir.
-
-**Boolean Operations for Shapes:** Şekiller arasında birleşme, kesişim veya fark gibi boolean işlemleri gerçekleştiren algoritmalar, kullanıcılara farklı şekiller oluşturabilme özgürlüğü sunar.
-
-**Geometric Transformation Algorithms:** Ölçekleme, döndürme, kaydırma gibi geometrik dönüşümleri uygulayan algoritmalar, kullanıcının tasarımını istediği şekilde yerleştirmelerine olanak tanır.
-
-**Soft Shading Algorithms:** Soft shading, bir nesnenin yüzeyine ışık ve gölge efektlerini eklemek için kullanılan bir grafik teknik veya algoritma türüdür. Soft shading, genellikle daha doğal ve gerçekçi bir görünüm elde etmek amacıyla kullanılır. Bu teknik, nesnenin yüzeyindeki renk geçişlerini yumuşatmak için kullanılan bir dizi matematiksel ve algoritmik hesaplamalar içerir.
-
-**Color Transformation Algorithms:** Bu algoritmalar, bir renk uzayındaki renkleri başka bir renk uzayındaki renklere dönüştüren matematiksel işlemlerdir. Bu dönüşümler genellikle renk uzayları arasında geçiş yapmayı sağlar ve renklerin farklı temsil biçimlerine çevrilmesine olanak tanır. Renk dönüşümleri genellikle görüntü işleme, grafik programlama, renk analizi ve diğer benzer alanlarda kullanılır.
-
-**Şekli ve Yazıyı Tanımlamadaki Bazı Yöntemler:**
-
-**Histogram tabanlı:** Bu teknik, eğriliği veya yoğunluğu gibi bazı özellik değerlerinin histogramı ile şekli temsil eder.
-
-**Dönüşüm tabanlı:** Bu teknik, Fourier veya wavelet dönüşümü gibi bir dönüşüm uygulanarak elde edilen katsayı kümesi ile şekli temsil eder.
-
-**Graf tabanlı:** Bu teknik, düğümleri şeklin noktalarına ve kenarları noktalar arasındaki ilişkilere karşılık gelen bir grafikle şekli temsil eder.
-
-**2D görüntü tabanlı:** Bu teknik, şeklin 2D görüntülerinden çıkarılan momentler veya Fourier tanımlayıcıları gibi bir özellik kümesi ile şekli temsil eder.
-
-**Özellik tabanlı:** Bu teknik, şeklin eğriliği veya simetrisi gibi geometrisinin bir yönünü yakalayan bir özellik kümesi ile şekli temsil eder.
-
-**Geometri tabanlı:** Bu teknik, sınırını yaklaşık olarak temsil eden çizgiler veya daireler gibi geometrik temellerin bir kümesi ile şekli temsil eder.
-
-**Uzantı tabanlı:** Bu teknik, şekli daha yüksek boyutlu uzaylara genişleterek, örneğin bir 3D model kullanarak bir 2D şekli temsil eder.
-
-**Hacim tabanlı:** Bu teknik, şekli hacmi veya iç mekanın başka bir ölçüsü ile temsil eder.
-
-
-
-**[ENG]**
 
 **Bresenham's Line Algorithm:** It is used in drawing a line between two points. It is an effective algorithm to determine each pixel position of the line through mathematical calculations.
 
@@ -107,13 +58,9 @@ React Native'de PencilKit'i kullanmak biraz daha fazla çaba gerektirse de, mobi
 
 ***
 
-**[TR]** Bu algoritmalar, kullanıcıların dövme tasarımları oluştururken temel görsel öğeleri ve operasyonları gerçekleştirmelerine yardımcı olur. Kullanıcı dostu bir arayüz ve bu algoritmaların etkili bir şekilde entegre edilmesi, uygulamanızın kullanıcılar için daha kullanışlı ve çekici olmasına katkı sağlar.
-
-**[ENG]** These algorithms help users implement basic visual elements and operations when creating tattoo designs. A user-friendly interface and effective integration of these algorithms contribute to making your application more useful and attractive to users.
+These algorithms help users implement basic visual elements and operations when creating tattoo designs. A user-friendly interface and effective integration of these algorithms contribute to making your application more useful and attractive to users.
 
 ## Overview of how image sharpening works:
-
-**[ENG]**
 
 **Load the image:** Read the image using OpenCV’s imread function and store it in a variable.
 
@@ -128,51 +75,8 @@ React Native'de PencilKit'i kullanmak biraz daha fazla çaba gerektirse de, mobi
 **Display the original and sharpened images:** Use OpenCV’s imshow function to display the original and sharpened images side by side. You can also save the sharpened image to a file using the imwrite function.
 
 
-**[TR]**
-İşte görüntü netleştirmenin nasıl çalıştığına dair genel bir bakış
-
-**Görüntüyü yükle:** Opencv'nin imread işlevini kullanarak görüntüyü okuyun ve bir değişkende saklayın.
-
-**Görüntüyü gri tonlamaya dönüştürme (isteğe bağlı):** İstenirse, opencv'nin cvtColor işlevini kullanarak görüntüyü gri tonlamaya dönüştürün. Görüntünün gri tonlamalı sürümüne keskinleştirme uygulamak istiyorsanız bu adım kullanışlıdır.
-
-**Keskinleştirme filtresi / çekirdeği oluşturma:** Kenarları ve ince ayrıntıları vurgulayan küçük bir değerler matrisi olan bir çekirdek tanımlayın. Yaygın bileme çekirdekleri arasında Laplacian, Keskin Olmayan Maskeleme veya Yüksek Geçiren filtreler bulunur.
-
-**Keskinleştirme filtresini uygulama:** Keskinleştirme çekirdeğini görüntüye uygulamak için opencv'nin filter2D işlevini kullanın. filter2D işlevi, görüntünün her pikseliyle çekirdeği bükerek kenarları ve ayrıntıları geliştirir.
-
-**Keskinleştirme gücünü ayarlama:** Çekirdekteki değerleri ayarlayarak keskinleştirme etkisinin gücünü kontrol edebilirsiniz. Daha yüksek değerler kenarlara yapılan vurguyu artırırken, daha düşük değerler daha hafif bir keskinleştirme etkisi sağlar.
-
-**Orijinal ve bilenmiş görüntüleri görüntüleme:** Orijinal ve bilenmiş görüntüleri yan yana görüntülemek için opencv'nin imshow işlevini kullanın. Keskinleştirilmiş görüntüyü imwrite işlevini kullanarak bir dosyaya da kaydedebilirsiniz.
-
-
 ## Computational Methods for Shape Manipulation
-**[TR]** Şekil analizi, biyoloji, bilgisayar destekli tasarım, askeri alan, bilgisayar görüşü, eğlence gibi birçok modern bilgi işlem sistemlerinin uygulamasında önemlidir. Bu uygulamalar, temel problem tipleri açısından şu şekilde karakterize edilebilir:
-
-**Eşleme:** İki şekil modeli arasındaki benzerliği hesaplamak ve farklarını belirlemek,
-
-**Kayıt:** eşlemeden daha güçlü olup, iki modeli optimal olarak hizalamak ve benzerliklerini farklılıklarını görselleştirmek,
-
-**Geri alım:** bir şekil sorgusuna en iyi uyan modelleri bulabilmek için bir şekil veritabanında,
-
-**Tanıma:** geri almaktan daha güçlü olup, bir şekil sorgusuna uygun şekilleri bulabilmek ve aynı zamanda bu şekillerin sorguyla uyuşup uyuşmadığını belirleyebilmek (örneğin, bir şüpheliler veritabanında el izi tanıma için),
-
-**Doğrulama:** belirli bir tolerans içinde iki şeklin eşleşip eşleşmediğini belirleyebilmek (hata tespiti veya CAD parça doğrulama için),
-
-**Kümeleme:** 3D model veritabanında, modeller arasındaki benzerlikler ve farklılıkları göz önüne alarak bu veritabanını bölebilmek,
-
-**Sınıflandırma:** belirli bir şekil sınıf belirtimi ve belirli bir şekil verildiğinde, bu şeklin hangi sınıfa ait olduğunu belirleyebilmek,
-
-**Özellik tespiti:** bir şekil üzerinde ilgi çeken geometrik özellikleri tespit edebilmek,
-
-**Segmentasyon:** bir şekli birkaç belirgin parçaya ayırabilmek,
-
-**Sentez:** belirli bir sınıf şekillerin otomatik olarak sentezleyebilmek,
-
-**Anlamsal etiketleme:** belirli bir şekil modeli hakkında anlamsal anlam çıkarabilmek (amaç, fonksiyon veya anlamsal veya duygusal açıklama bulmak için).
-
-Bu kategorizasyon, bilgisayar sistemlerinde şekilleri manipüle etmek için gereken mekanizmaların açık bir genel bakışını sağlar. Her bir uygulamada, şekil nasıl tanımlanacak, görevi gerçekleştirmek için hangi türde özelliklere ihtiyaç duyulacak belirlenmelidir. Örneğin, bir veritabanından şekilleri geri almak için kullanılan tanımlamalar, sorgunun hesaplama süresini azaltmak amacıyla hafif olma eğilimindedir; aynı zamanda, bir veritabanındaki şekilleri tanıma veya iki şekili eşleştirme için kullanılan tanımlama teknikleri, şeklin daha ayrıntılı bir tanımını sağlamaya eğilimlidir; bu da sistem tarafından kullanıcıya sağlanması gereken hassasiyet ve doğruluk seviyesi ile bağlantılıdır. Bu, tanımlama teknikleri arasında teknik performansa (hızlı mı yoksa yavaş mı) ve ayırt edici güce (yüksek mi yoksa düşük mü) dayalı bir rekabete yol açacaktır. Tanımlayıcıların içsel temel tanımı gibi diğer özellikler, hangisinin hangi işleve karşılık geldiğini belirlemek için bir karşılaştırma öğesi olacaktır.
-
-
-**[ENG]** Shape analysis is important to many modern applications of computing systems, in several fields such as biology, computer-aided design, the military domain, computer vision, entertainment, etc. These applications can be characterized by the following basic problem types:
+Shape analysis is important to many modern applications of computing systems, in several fields such as biology, computer-aided design, the military domain, computer vision, entertainment, etc. These applications can be characterized by the following basic problem types:
 
 **Matching:** to be able to compute the similarity between two shape models and characterize their differences,
 
@@ -201,7 +105,7 @@ This categorization provides a clear overview of the mechanisms that are require
 
 
 ## Procreate
-**[ENG]** Procreate is a powerful drawing and painting application designed for creating digital art on the iPad. Some key features it provides to users:
+Procreate is a powerful drawing and painting application designed for creating digital art on the iPad. Some key features it provides to users:
 
 **Natural Drawing Experience:** Procreate is tailored to provide a natural drawing experience on a touchscreen, giving artists the feeling of using real pens and brushes.
 
@@ -223,31 +127,8 @@ This categorization provides a clear overview of the mechanisms that are require
 
 Procreate caters to a wide range of users, from professional artists to beginners, and it is regularly updated with new features.
 
-
-**[TR]** Procreate, iPad üzerinde dijital sanat oluşturmak için tasarlanmış güçlü bir çizim ve boyama uygulamasıdır. Procreate'in kullanıcılara sağladığı bazı önemli özellikler:
-
-**Doğal Çizim Deneyimi:** Procreate, dokunmatik ekran üzerinde gerçek kalem ve fırça hissiyatını sağlamak için özel olarak tasarlanmıştır. Bu, sanatçılara doğal bir çizim deneyimi sunar.
-
-**Geniş Fırça Kütüphanesi:** Procreate, birçok farklı fırça türünü içeren geniş bir fırça kütüphanesi sunar. Bu fırçalar, suluboya, yağlı boya, kalem, kurşun kalem ve daha birçok çeşidi içerir.
-
-**Yüksek Çözünürlük ve Katman Desteği:** Uygulama, yüksek çözünürlükte çalışma imkanı sunar, bu da sanatçılara detaylı eserler oluşturma özgürlüğü tanır. Ayrıca, katman desteği ile çalışma, daha fazla esneklik sağlar.
-
-**Hızlı Performans:** Procreate, güçlü bir performansa sahiptir ve sanatçılara büyük dosyalar üzerinde bile sorunsuz bir şekilde çalışma olanağı tanır.
-
-**Çeşitli Araçlar ve Efektler:** Uygulama, kullanıcılara metin eklemek, döndürmek, deforme etmek, seçim araçları kullanmak gibi çeşitli araçlar ve efektler sunar. Ayrıca, perspektif araçları gibi özelliklerle de eserlerinizi daha dinamik hale getirebilirsiniz.
-
-**Time-lapse Kaydı:** Procreate, eserinizin oluşturulma sürecini kaydedebilir ve bu kaydı daha sonra paylaşmanıza olanak tanır.
-
-**Gelişmiş Renk Seçenekleri:** Procreate, RGB, CMYK ve HEX gibi renk profilleriyle çalışabilir. Renk paleti seçenekleri geniştir ve renk düzenleme yetenekleri mevcuttur.
-
-**İleri Düzenleme ve Geri Alma:** Hızlı geri alma (undo) ve ileri alma (redo) özellikleri sayesinde, kullanıcılar hızlıca bir adım geri gidip değişiklikleri geri alabilirler.
-
-**Paylaşım ve İntegrasyon:** Procreate ile oluşturduğunuz eserleri çeşitli formatlarda dışa aktarabilirsiniz. Ayrıca, popüler sosyal medya platformlarına doğrudan paylaşım da yapabilirsiniz.
-
-Procreate, profesyonel sanatçılardan amatörlere kadar geniş bir kullanıcı kitlesine hitap eden bir uygulamadır ve sürekli olarak güncellenerek yeni özellikler eklenmektedir.
-
 ## InkHunter
-**[ENG]** The app includes a selection of designs by different tattoo artists that you can try out virtually via the automagic of smartphone-powered augmented reality placing pixels on your flesh in real-time.
+The app includes a selection of designs by different tattoo artists that you can try out virtually via the automagic of smartphone-powered augmented reality placing pixels on your flesh in real-time.
 You can also upload your own sketches to the app to see whether your pen skills are sharp enough to merit leaving a permanent mark on your person. Some key features it provides to users:
 
 A Viewer Mode: The viewer mode is where users can see what their tattoos look like when they put them on their bodies before buying them. In this mode, users can also edit their chosen design’s size, color, and other details before purchasing.
@@ -262,23 +143,8 @@ Social Media Sharing: An interactive platform for sharing your experience with o
 
 
 
-**[TR]** Uygulama, pikselleri teninize gerçek zamanlı olarak yerleştiren akıllı telefonla çalışan artırılmış gerçekliğin otomatik büyüsü aracılığıyla sanal olarak deneyebileceğiniz, farklı dövme sanatçılarının tasarımlarından oluşan bir seçki içerir.
-
-Ayrıca kalem becerilerinizin, kişinizde kalıcı bir iz bırakmayı hak edecek kadar keskin olup olmadığını görmek için kendi çizimlerinizi de uygulamaya yükleyebilirsiniz. Kullanıcılara sağladığı bazı önemli özellikler:
-
-Görüntüleyici Modu: Görüntüleyici modu, kullanıcıların dövmeleri satın almadan önce vücutlarına koyduklarında nasıl göründüğünü görebilecekleri yerdir. Bu modda kullanıcılar, satın almadan önce seçtikleri tasarımın boyutunu, rengini ve diğer ayrıntılarını da düzenleyebilirler.
-
-Düzenleme Modu: Bu mod, kullanıcıların herhangi bir satın alma işlemi yapmadan önce seçtikleri tasarımları kendi beğenilerine göre özelleştirmelerini sağlar. Renkleri değiştirebilir ve parlaklık veya gölge gibi efektler ekleyerek tasarımların AR uygulamasıyla görüntülendiğinde daha çekici ve gerçekçi görünmesini sağlayabilirler.
-
-Dövme Tasarımı: Dövme uygulaması, kullanıcıların tercihlerine göre dövme tasarımları oluşturabileceği veya düzenleyebileceği bir dizi tasarım seçeneğine sahip olmalıdır. Kullanıcılar kabile dövmeleri, Kelt dövmeleri, Japon dövmeleri, Çin dövmeleri veya kişiliğinize ve zevkinize uygun diğer popüler dövme tasarımları gibi herhangi bir dövme türünü seçebilirler.
-
-Mürekkep Modu: AR Tattoo Uygulamasının mürekkep modu özelliği, sıfırdan özel dövmeler oluşturmanıza olanak tanır. Tek yapmanız gereken “Yeni” butonuna basmak ve ardından dövmenizin boyutunu ve şeklini seçmek. Bunları seçtikten sonra dövmenizde hangi renk mürekkebin olmasını ve ne kadar detay olmasını istediğinizi seçebilirsiniz. Ayrıca gölge ekleme ve hatta tasarımınızı görüntülediğiniz açıyı değiştirme seçeneğiniz de vardır. Bu seçimlerden sonra “Oluştur”a basın ve oluşturduğunuz eserin ekranda görünmesini bekleyin!
-
-Sosyal Medya Paylaşımı: Deneyiminizi çevrimiçi olarak başkalarıyla paylaşmak için etkileşimli bir platform. Bu, hem müşteriler hem de işletmenin kendisi için marka bilinirliği oluşturmaya yardımcı olabilir.
-
-
 ## Adobe Photoshop
-**[ENG]** Adobe Photoshop provides a wide range of features for professional editing and graphic design. Here are some key features that Photoshop offers to users:
+Adobe Photoshop provides a wide range of features for professional editing and graphic design. Here are some key features that Photoshop offers to users:
 
 Layers: Layers allow users to edit and adjust different elements separately, making designs more flexible and editable.
 
@@ -302,41 +168,17 @@ Automation and Scripting: Photoshop allows users to automate tasks and create cu
 
 These features have made Photoshop a popular tool among a diverse user base for professional editing, graphic design, and various creative projects.
 
-**[TR]** Adobe Photoshop, profesyonel düzenleme ve grafik tasarımı için kullanılan güçlü bir yazılım paketidir. Photoshop, birçok özellik sunarak kullanıcılara geniş bir yaratıcılık ve düzenleme aracı yelpazesi sunar. İşte Adobe Photoshop'un sağladığı bazı temel özellikler:
-
-Katmanlar (Layers): Katmanlar, farklı öğeleri ayrı ayrı düzenleme ve ayarlama olanağı tanıyan temel bir özelliktir. Bu, tasarımları daha esnek ve düzenlenebilir hale getirir.
-
-Filtreler ve Efektler: Photoshop, resimlere çeşitli filtreler ve efektler uygulama olanağı sağlar. Bu özellik sayesinde fotoğrafların görünümünü değiştirme, renk düzenleme ve özel efektler ekleyebilme imkanı elde edersiniz.
-
-Araçlar ve Seçenekler: Photoshop, metin düzenleme, çizim araçları, boya fırçaları, dokular, lehçeler, düzenleme araçları ve daha birçok araç ve seçenek sunar.
-
-Renk Düzenleme ve Renk Uyumlaması: Renk tonu, doygunluk ve parlaklık gibi özelliklerle resimlerin renklerini düzenleme olanağı sağlar. Ayrıca renk dengeleme ve renk düzenleme araçları ile resimlerin renklerini ayarlama imkanı sunar.
-
-Maskeleme ve Kesim (Masking and Cutting): Photoshop, karmaşık seçimler oluşturmak için maskeleme araçları sağlar. Ayrıca, resimler üzerinde kesim ve kopyalama işlemleri için kesim araçları sunar.
-
-Retuş ve Onarım Araçları: Fotoğraflarda lekeleri, kusurları veya istenmeyen nesneleri düzeltmek için retuş araçları ve içerik farklılaştırma özellikleri sunar.
-
-3D Desteği: Photoshop, 3D modelleme ve düzenleme için araçlar içerir. Bu özellik, grafik tasarımcıların ve sanatçıların 3D içerikleri işlemelerine olanak tanır.
-
-Dosya Biçimleri Desteği: Photoshop, birçok yaygın dosya biçimini destekler ve bu sayede farklı medya türlerini düzenleyebilme imkanı sağlar.
-
-Topluluk ve Eğitim Kaynakları: Adobe Creative Cloud aracılığıyla, Photoshop kullanıcıları, diğer tasarımcılar ve içerik oluşturucularla iletişim kurabilirler. Ayrıca, Adobe'nin kendi kaynakları ve çevrimiçi topluluklar aracılığıyla eğitim kaynaklarına erişim sağlanır.
-
-Otomatik İşlemler ve Scripting: Photoshop, iş akışlarınızı hızlandırmak için otomatik işlemler ve özelleştirilebilir komut dosyaları oluşturma yeteneği sunar.
-
-Bu özellikler, Photoshop'u geniş bir kullanıcı kitlesi arasında popüler bir araç haline getirmiştir ve profesyonel düzenleme, grafik tasarımı ve diğer yaratıcı projeler için yaygın olarak kullanılmaktadır.
-
 ***
 
 ## REFERENCES
-* https://blog.logrocket.com/build-react-native-drawing-app-pencilkit/
-* https://www.dovmemalzemesi.com/blog/icerik/10-dakikada-dovme-igneleri-hakkinda-her-sey
-* https://www.researchgate.net/publication/281923358_Computational_Methods_for_Shape_Manipulation_in_generation_a_literature_review
-* https://techcrunch.com/2016/04/06/inkhunter-is-an-ar-app-for-trying-tattoos-before-you-ink-indelibly/
-* https://medium.com/brush-brushes-for-procreate/mastering-textures-in-procreate-a-beginners-guide-to-enhancing-your-digital-art-f9f81cea43a5
-* https://tr.wikipedia.org/wiki/Anasayfa
-* https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/
-* https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm
-* https://www.arcjournals.org/pdfs/ijirec/v6-i2/2.pdf
-* http://www.ibrahimcayiroglu.com/Dokumanlar/GoruntuIsleme/Goruntu_Isleme_Ders_Notlari-2.Hafta.pdf
+1. https://blog.logrocket.com/build-react-native-drawing-app-pencilkit/
+2. https://www.dovmemalzemesi.com/blog/icerik/10-dakikada-dovme-igneleri-hakkinda-her-sey
+3. https://www.researchgate.net/publication/281923358_Computational_Methods_for_Shape_Manipulation_in_generation_a_literature_review
+4. https://techcrunch.com/2016/04/06/inkhunter-is-an-ar-app-for-trying-tattoos-before-you-ink-indelibly/
+5. https://medium.com/brush-brushes-for-procreate/mastering-textures-in-procreate-a-beginners-guide-to-enhancing-your-digital-art-f9f81cea43a5
+6. https://tr.wikipedia.org/wiki/Anasayfa
+7. https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/
+8. https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm
+9. https://www.arcjournals.org/pdfs/ijirec/v6-i2/2.pdf
+10. http://www.ibrahimcayiroglu.com/Dokumanlar/GoruntuIsleme/Goruntu_Isleme_Ders_Notlari-2.Hafta.pdf
 
