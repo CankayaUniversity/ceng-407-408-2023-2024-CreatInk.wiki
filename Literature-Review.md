@@ -106,7 +106,7 @@ Here's how you can utilize React Native and Python for mobile geospatial applica
 Conclusion:
 Combining React Native and Python for mobile geospatial applications provides a powerful solution for developing feature-rich, cross-platform apps. React Native offers a seamless user interface development experience, while Python's geospatial libraries provide robust data processing and analysis capabilities. The integration of these technologies enables the creation of mobile geospatial applications with functionalities such as map integration, geolocation, geocoding, offline capabilities, spatial data visualization, and more.
 
-## Algorithms That We Are Going to Use
+## Algorithms That We Can Posibilly Use
 
 **Bresenham's Line Algorithm:** It is used in drawing a line between two points. It is an effective algorithm to determine each pixel position of the line through mathematical calculations.
 
