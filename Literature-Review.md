@@ -1,10 +1,10 @@
-## Abstract
-**[ENG]** Nowadays, many image applications are used in tattoo design and making. However, among these applications, there is no application whose only target is tattooing. We aimed to carry out a study for this purpose in our project. For this purpose, we aim to add and develop features only to facilitate tattoo design and work by using image processing with creatINK.
+# Abstract
+**[EN]** Nowadays, many image applications are used in tattoo design and making. However, among these applications, there is no application whose only target is tattooing. We aimed to carry out a study for this purpose in our project. For this purpose, we aim to add and develop features only to facilitate tattoo design and work by using image processing with creatINK.
 
 **[TR]** Günümüzde dövme tasarımı ve yapımı aşamasında birçok görüntü uygulaması kullanılıyor. Fakat bu uygulamalar arasında sadece hedefi dövme olan bir uygulama bulunmuyor. Biz ise projemizde bu amaca yönelik bir çalışma yapmayı amaçladık. Bu amaç doğrultusunda creatINK ile görüntü işleme kullanarak sadece dövme tasarımı ve işlerin kolaylaştırılması adına özellikler eklemeyi ve geliştirmeyi hedefliyoruz.
 
 
-## Introduction
+# Introduction
 For an efficient and effective creatINK application, it is important that a useful interface where you can easily design a tattoo, and that the quality, shading and layers of the designed tattoo are clear.
 
 It is reported that it is mostly addressed to Millennials and the younger generation around the world. Applications similar to this image processing project have a worldwide annual industry market budget of $3 Billion.
@@ -13,7 +13,7 @@ For this aim, there are some features that we are going to use and we have resea
 These researches we have made about image processing will serve us for this purpose. In addition, we will use a special kit that is only for tattoo design. This kit will be a needle kit, not a pen kit. This is how we will simulate tattoo drawings.
 
 
-## Similar Works
+# Similar Works
 
 ### InkHunter
 The app includes a selection of designs by different tattoo artists that you can try out virtually via the automagic of smartphone-powered augmented reality placing pixels on your flesh in real-time.
@@ -78,7 +78,7 @@ Automation and Scripting: Photoshop allows users to automate tasks and create cu
 
 These features have made Photoshop a popular tool among a diverse user base for professional editing, graphic design, and various creative projects.
 
-## Development Environment
+# Development Environment
 
 ### Building a React Native drawing app with PencilKit
 Apple’s PencilKit API is a software framework that allows developers to incorporate the features and functionality of the Apple Pencil into their own applications. PencilKit provides a range of tools and techniques for developers to enable users to draw, sketch, write, and annotate within their apps using the Apple Pencil.
@@ -87,7 +87,7 @@ Although using PencilKit in React Native may require some additional effort, it 
 
 
 ### Using React Native and Python for Mobile Geospatial Applications
-React Native is a popular framework for developing mobile applications, while Python is a versatile programming language often used for geospatial data analysis and processing. Combining the two can provide a powerful solution for building mobile geospatial applications.
+React Native is a popular framework for developing mobile applications, while Python is a versatile programming language often used for geospatial data analysis and processing. Combining the two can provide a powerful solution for building mobile geospatial applications. \
 Here's how you can utilize React Native and Python for mobile geospatial applications:
 * Setting up the React Native environment: Start by setting up your development environment for React Native. Install Node.js, the React Native CLI, and other dependencies as outlined in the official React Native documentation.
 * Creating a React Native project: Use the React Native CLI to create a new project. This will generate the basic file structure and configuration files required for your mobile app.
