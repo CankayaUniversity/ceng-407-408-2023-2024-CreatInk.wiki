@@ -27,7 +27,7 @@ Tattoo Design: The tattoo app should have a range of design options through whic
 
 Ink Mode: The ink mode feature of the AR Tattoo App allows you to create custom tattoos from scratch. All you need to do is press the “New” button and then choose the size and shape of your tattoo. Once you have selected these things, you can choose what color ink you would like on your tattoo and how much detail you want on it. You also have the option to add shading or even change the angle at which you view your design. After these choices, press “Create” and wait for your creation to appear on screen!
 
-Social Media Sharing: An interactive platform for sharing your experience with others online. This can help build brand awareness for both customers and the business itself.
+Social Media Sharing: An interactive platform for sharing your experience with others online. This can help build brand awareness for both customers and the business itself.[4]
 
 ### Procreate
 Procreate is a powerful drawing and painting application designed for creating digital art on the iPad. Some key features it provides to users:
@@ -50,7 +50,7 @@ Procreate is a powerful drawing and painting application designed for creating d
 
 **Sharing and Integration:** Procreate allows users to export their creations in various formats. Additionally, direct sharing to popular social media platforms is supported.
 
-Procreate caters to a wide range of users, from professional artists to beginners, and it is regularly updated with new features.
+Procreate caters to a wide range of users, from professional artists to beginners, and it is regularly updated with new features.[5]
 
 
 ### Adobe Photoshop
