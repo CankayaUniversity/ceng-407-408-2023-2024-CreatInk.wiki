@@ -17,7 +17,70 @@ Apple’s PencilKit API is a software framework that allows developers to incorp
 With features like stroke recognition, handwriting recognition, pressure sensitivity, and tilt detection, the PencilKit API enables a more natural and intuitive experience for users when creating digital drawings, notes, or other forms of hand-written content. PencilKit allows developers to customize the appearance and behavior of the Apple Pencil within their apps, including the type of strokes recognized, the thickness and opacity of lines, and the range of available colors and brushes.
 Although using PencilKit in React Native may require some additional effort, it can offer a valuable and engaging experience for users of mobile apps.
 
+##Similar Works
 
+## InkHunter
+The app includes a selection of designs by different tattoo artists that you can try out virtually via the automagic of smartphone-powered augmented reality placing pixels on your flesh in real-time.
+You can also upload your own sketches to the app to see whether your pen skills are sharp enough to merit leaving a permanent mark on your person. Some key features it provides to users:
+
+A Viewer Mode: The viewer mode is where users can see what their tattoos look like when they put them on their bodies before buying them. In this mode, users can also edit their chosen design’s size, color, and other details before purchasing.
+
+An Edit Mode: This mode enables users to edit their chosen designs to customize them according to their liking before making any purchases. They can change colors and add effects such as glow or shadow, making the designs look more attractive and realistic when viewed through an AR app.
+
+Tattoo Design: The tattoo app should have a range of design options through which the users can create or edit tattoo designs as per their preferences. The users can choose any type of tattoo such as tribal tattoos, Celtic tattoos, Japanese tattoos, Chinese tattoos, or any other popular tattoo design that suits your personality and taste.
+
+Ink Mode: The ink mode feature of the AR Tattoo App allows you to create custom tattoos from scratch. All you need to do is press the “New” button and then choose the size and shape of your tattoo. Once you have selected these things, you can choose what color ink you would like on your tattoo and how much detail you want on it. You also have the option to add shading or even change the angle at which you view your design. After these choices, press “Create” and wait for your creation to appear on screen!
+
+Social Media Sharing: An interactive platform for sharing your experience with others online. This can help build brand awareness for both customers and the business itself.
+
+## Procreate
+Procreate is a powerful drawing and painting application designed for creating digital art on the iPad. Some key features it provides to users:
+
+**Natural Drawing Experience:** Procreate is tailored to provide a natural drawing experience on a touchscreen, giving artists the feeling of using real pens and brushes.
+
+**Extensive Brush Library:** The app offers a wide variety of brushes, including watercolor, oil paint, pencil, and more, allowing artists to explore different styles.
+
+**High-Resolution and Layer Support:** Procreate allows users to work in high resolution, enabling detailed artwork. The support for layers provides flexibility in the creative process.
+
+**Fast Performance:** The application is optimized for high performance, allowing artists to work seamlessly even with large files.
+
+**Various Tools and Effects:** Procreate provides a range of tools and effects, such as adding text, rotating, distorting, and using selection tools. Features like perspective tools enhance the dynamism of the artwork.
+
+**Time-lapse Recording:** Procreate can record the creation process of your artwork, and you can share the time-lapse recording with others.
+
+**Diverse Color Options:** The app supports various color profiles, including RGB, CMYK, and HEX. It offers a broad color palette and editing capabilities.
+
+**Advanced Editing and Undo/Redo:** Users can quickly undo or redo actions, allowing for easy correction of mistakes or changes in the creative process.
+
+**Sharing and Integration:** Procreate allows users to export their creations in various formats. Additionally, direct sharing to popular social media platforms is supported.
+
+Procreate caters to a wide range of users, from professional artists to beginners, and it is regularly updated with new features.
+
+
+## Adobe Photoshop
+Adobe Photoshop provides a wide range of features for professional editing and graphic design. Here are some key features that Photoshop offers to users:
+
+Layers: Layers allow users to edit and adjust different elements separately, making designs more flexible and editable.
+
+Filters and Effects: Photoshop enables the application of various filters and effects to images, allowing users to change the appearance, perform color corrections, and add special effects.
+
+Tools and Options: Photoshop offers a variety of tools and options, including text editing, drawing tools, paintbrushes, textures, gradients, and editing tools.
+
+Color Editing and Matching: Users can edit colors in images using features such as hue, saturation, and brightness adjustments. Photoshop also provides tools for color balancing and color correction.
+
+Masking and Cutting: Photoshop provides tools for creating complex selections through masking. It also includes cutting tools for cropping and copying elements in images.
+
+Retouching and Healing Tools: Retouching tools in Photoshop allow users to fix blemishes, imperfections, or unwanted objects in photos. Content-aware features assist in seamless corrections.
+
+3D Support: Photoshop includes tools for 3D modeling and editing, catering to graphic designers and artists working with 3D content.
+
+File Format Support: Photoshop supports various common file formats, allowing users to edit different types of media.
+
+Community and Educational Resources: Through Adobe Creative Cloud, Photoshop users can connect with other designers and content creators. Adobe also provides educational resources and online communities for learning.
+
+Automation and Scripting: Photoshop allows users to automate tasks and create customizable scripts to streamline workflows.
+
+These features have made Photoshop a popular tool among a diverse user base for professional editing, graphic design, and various creative projects.
 
 ## Algorithms That We Are Going to Use
 
@@ -104,69 +167,9 @@ don’t match the query (for instance for hand print recognition in a database o
 This categorization provides a clear overview of the mechanisms that are required in order to manipulate shapes within computational systems. In each of these applications, one will have to determine how shape will be described, what features are required in order to achieve the task. For instance, the descriptions used to retrieve shapes within a database will tend to be light, in order to reduce the computation time of the request; they will also provide a broad definition of the shapes, tending to let some tolerance in the definition of the similarity between the shapes. On the other hand, description techniques used to recognize shapes within a database, or to match two shapes, will tend to provide a more detailed description of the shape; this is linked to the level of precision and accuracy that the system will have to provide to the user. This will lead to a competition between description techniques based on their technical performance, such as its efficiency (is it fast or slow) and its discriminative power (is it high or low). Other features of descriptors such as their inner fundamental definition will be an element of comparison for determining which one corresponds to which function.
 
 
-## Procreate
-Procreate is a powerful drawing and painting application designed for creating digital art on the iPad. Some key features it provides to users:
-
-**Natural Drawing Experience:** Procreate is tailored to provide a natural drawing experience on a touchscreen, giving artists the feeling of using real pens and brushes.
-
-**Extensive Brush Library:** The app offers a wide variety of brushes, including watercolor, oil paint, pencil, and more, allowing artists to explore different styles.
-
-**High-Resolution and Layer Support:** Procreate allows users to work in high resolution, enabling detailed artwork. The support for layers provides flexibility in the creative process.
-
-**Fast Performance:** The application is optimized for high performance, allowing artists to work seamlessly even with large files.
-
-**Various Tools and Effects:** Procreate provides a range of tools and effects, such as adding text, rotating, distorting, and using selection tools. Features like perspective tools enhance the dynamism of the artwork.
-
-**Time-lapse Recording:** Procreate can record the creation process of your artwork, and you can share the time-lapse recording with others.
-
-**Diverse Color Options:** The app supports various color profiles, including RGB, CMYK, and HEX. It offers a broad color palette and editing capabilities.
-
-**Advanced Editing and Undo/Redo:** Users can quickly undo or redo actions, allowing for easy correction of mistakes or changes in the creative process.
-
-**Sharing and Integration:** Procreate allows users to export their creations in various formats. Additionally, direct sharing to popular social media platforms is supported.
-
-Procreate caters to a wide range of users, from professional artists to beginners, and it is regularly updated with new features.
-
-## InkHunter
-The app includes a selection of designs by different tattoo artists that you can try out virtually via the automagic of smartphone-powered augmented reality placing pixels on your flesh in real-time.
-You can also upload your own sketches to the app to see whether your pen skills are sharp enough to merit leaving a permanent mark on your person. Some key features it provides to users:
-
-A Viewer Mode: The viewer mode is where users can see what their tattoos look like when they put them on their bodies before buying them. In this mode, users can also edit their chosen design’s size, color, and other details before purchasing.
-
-An Edit Mode: This mode enables users to edit their chosen designs to customize them according to their liking before making any purchases. They can change colors and add effects such as glow or shadow, making the designs look more attractive and realistic when viewed through an AR app.
-
-Tattoo Design: The tattoo app should have a range of design options through which the users can create or edit tattoo designs as per their preferences. The users can choose any type of tattoo such as tribal tattoos, Celtic tattoos, Japanese tattoos, Chinese tattoos, or any other popular tattoo design that suits your personality and taste.
-
-Ink Mode: The ink mode feature of the AR Tattoo App allows you to create custom tattoos from scratch. All you need to do is press the “New” button and then choose the size and shape of your tattoo. Once you have selected these things, you can choose what color ink you would like on your tattoo and how much detail you want on it. You also have the option to add shading or even change the angle at which you view your design. After these choices, press “Create” and wait for your creation to appear on screen!
-
-Social Media Sharing: An interactive platform for sharing your experience with others online. This can help build brand awareness for both customers and the business itself.
 
 
 
-## Adobe Photoshop
-Adobe Photoshop provides a wide range of features for professional editing and graphic design. Here are some key features that Photoshop offers to users:
-
-Layers: Layers allow users to edit and adjust different elements separately, making designs more flexible and editable.
-
-Filters and Effects: Photoshop enables the application of various filters and effects to images, allowing users to change the appearance, perform color corrections, and add special effects.
-
-Tools and Options: Photoshop offers a variety of tools and options, including text editing, drawing tools, paintbrushes, textures, gradients, and editing tools.
-
-Color Editing and Matching: Users can edit colors in images using features such as hue, saturation, and brightness adjustments. Photoshop also provides tools for color balancing and color correction.
-
-Masking and Cutting: Photoshop provides tools for creating complex selections through masking. It also includes cutting tools for cropping and copying elements in images.
-
-Retouching and Healing Tools: Retouching tools in Photoshop allow users to fix blemishes, imperfections, or unwanted objects in photos. Content-aware features assist in seamless corrections.
-
-3D Support: Photoshop includes tools for 3D modeling and editing, catering to graphic designers and artists working with 3D content.
-
-File Format Support: Photoshop supports various common file formats, allowing users to edit different types of media.
-
-Community and Educational Resources: Through Adobe Creative Cloud, Photoshop users can connect with other designers and content creators. Adobe also provides educational resources and online communities for learning.
-
-Automation and Scripting: Photoshop allows users to automate tasks and create customizable scripts to streamline workflows.
-
-These features have made Photoshop a popular tool among a diverse user base for professional editing, graphic design, and various creative projects.
 
 ***
 
