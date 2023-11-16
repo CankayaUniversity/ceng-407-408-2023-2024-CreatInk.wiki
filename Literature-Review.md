@@ -83,7 +83,7 @@ These features have made Photoshop a popular tool among a diverse user base for 
 ### Building a React Native drawing app with PencilKit
 Apple’s PencilKit API is a software framework that allows developers to incorporate the features and functionality of the Apple Pencil into their own applications. PencilKit provides a range of tools and techniques for developers to enable users to draw, sketch, write, and annotate within their apps using the Apple Pencil.
 With features like stroke recognition, handwriting recognition, pressure sensitivity, and tilt detection, the PencilKit API enables a more natural and intuitive experience for users when creating digital drawings, notes, or other forms of hand-written content. PencilKit allows developers to customize the appearance and behavior of the Apple Pencil within their apps, including the type of strokes recognized, the thickness and opacity of lines, and the range of available colors and brushes.
-Although using PencilKit in React Native may require some additional effort, it can offer a valuable and engaging experience for users of mobile apps.
+Although using PencilKit in React Native may require some additional effort, it can offer a valuable and engaging experience for users of mobile apps. [1]
 
 
 ### Using React Native and Python for Mobile Geospatial Applications
@@ -104,7 +104,7 @@ Here's how you can utilize React Native and Python for mobile geospatial applica
 * Geocoding and reverse geocoding: Geocoding is the process of converting an address or place name into geographic coordinates, while reverse geocoding involves converting coordinates into meaningful addresses. Python libraries like Geopy or GeoPy provide geocoding and reverse geocoding functionality that can be used in conjunction with React Native to add address search or location-based services to your app.
 * Spatial data visualization: Python offers powerful libraries for visualizing geospatial data, such as Matplotlib, Plotly, or Folium. You can process geospatial data on the Python backend and generate visualizations that can be sent back to the React Native app for display. This allows you to present complex spatial data in a user-friendly manner.
 Conclusion:
-Combining React Native and Python for mobile geospatial applications provides a powerful solution for developing feature-rich, cross-platform apps. React Native offers a seamless user interface development experience, while Python's geospatial libraries provide robust data processing and analysis capabilities. The integration of these technologies enables the creation of mobile geospatial applications with functionalities such as map integration, geolocation, geocoding, offline capabilities, spatial data visualization, and more.
+Combining React Native and Python for mobile geospatial applications provides a powerful solution for developing feature-rich, cross-platform apps. React Native offers a seamless user interface development experience, while Python's geospatial libraries provide robust data processing and analysis capabilities. The integration of these technologies enables the creation of mobile geospatial applications with functionalities such as map integration, geolocation, geocoding, offline capabilities, spatial data visualization, and more. [9]
 
 ### Algorithms That We Can Possibly Use
 
