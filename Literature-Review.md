@@ -19,7 +19,7 @@ Although using PencilKit in React Native may require some additional effort, it 
 
 ## Similar Works
 
-## InkHunter
+### InkHunter
 The app includes a selection of designs by different tattoo artists that you can try out virtually via the automagic of smartphone-powered augmented reality placing pixels on your flesh in real-time.
 You can also upload your own sketches to the app to see whether your pen skills are sharp enough to merit leaving a permanent mark on your person. Some key features it provides to users:
 
@@ -33,7 +33,7 @@ Ink Mode: The ink mode feature of the AR Tattoo App allows you to create custom 
 
 Social Media Sharing: An interactive platform for sharing your experience with others online. This can help build brand awareness for both customers and the business itself.
 
-## Procreate
+### Procreate
 Procreate is a powerful drawing and painting application designed for creating digital art on the iPad. Some key features it provides to users:
 
 **Natural Drawing Experience:** Procreate is tailored to provide a natural drawing experience on a touchscreen, giving artists the feeling of using real pens and brushes.
@@ -57,7 +57,7 @@ Procreate is a powerful drawing and painting application designed for creating d
 Procreate caters to a wide range of users, from professional artists to beginners, and it is regularly updated with new features.
 
 
-## Adobe Photoshop
+### Adobe Photoshop
 Adobe Photoshop provides a wide range of features for professional editing and graphic design. Here are some key features that Photoshop offers to users:
 
 Layers: Layers allow users to edit and adjust different elements separately, making designs more flexible and editable.
