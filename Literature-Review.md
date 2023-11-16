@@ -27,7 +27,7 @@ Tattoo Design: The tattoo app should have a range of design options through whic
 
 Ink Mode: The ink mode feature of the AR Tattoo App allows you to create custom tattoos from scratch. All you need to do is press the “New” button and then choose the size and shape of your tattoo. Once you have selected these things, you can choose what color ink you would like on your tattoo and how much detail you want on it. You also have the option to add shading or even change the angle at which you view your design. After these choices, press “Create” and wait for your creation to appear on screen!
 
-Social Media Sharing: An interactive platform for sharing your experience with others online. This can help build brand awareness for both customers and the business itself.[4]
+Social Media Sharing: An interactive platform for sharing your experience with others online. This can help build brand awareness for both customers and the business itself. [4]
 
 ### Procreate
 Procreate is a powerful drawing and painting application designed for creating digital art on the iPad. Some key features it provides to users:
@@ -50,7 +50,7 @@ Procreate is a powerful drawing and painting application designed for creating d
 
 **Sharing and Integration:** Procreate allows users to export their creations in various formats. Additionally, direct sharing to popular social media platforms is supported.
 
-Procreate caters to a wide range of users, from professional artists to beginners, and it is regularly updated with new features.[5]
+Procreate caters to a wide range of users, from professional artists to beginners, and it is regularly updated with new features. [5]
 
 
 ### Adobe Photoshop
@@ -85,9 +85,8 @@ Apple’s PencilKit API is a software framework that allows developers to incorp
 With features like stroke recognition, handwriting recognition, pressure sensitivity, and tilt detection, the PencilKit API enables a more natural and intuitive experience for users when creating digital drawings, notes, or other forms of hand-written content. PencilKit allows developers to customize the appearance and behavior of the Apple Pencil within their apps, including the type of strokes recognized, the thickness and opacity of lines, and the range of available colors and brushes.
 Although using PencilKit in React Native may require some additional effort, it can offer a valuable and engaging experience for users of mobile apps.
 
+
 ### Using React Native and Python for Mobile Geospatial Applications
-
-
 React Native is a popular framework for developing mobile applications, while Python is a versatile programming language often used for geospatial data analysis and processing. Combining the two can provide a powerful solution for building mobile geospatial applications.
 Here's how you can utilize React Native and Python for mobile geospatial applications:
 * Setting up the React Native environment: Start by setting up your development environment for React Native. Install Node.js, the React Native CLI, and other dependencies as outlined in the official React Native documentation.
@@ -174,7 +173,7 @@ don’t match the query (for instance for hand print recognition in a database o
 
 **Semantic labeling:** to be able to infer semantic meaning regarding a given shape model (either for finding its purpose, function, or its semantic or emotional description).
 
-This categorization provides a clear overview of the mechanisms that are required in order to manipulate shapes within computational systems. In each of these applications, one will have to determine how shape will be described, what features are required in order to achieve the task. For instance, the descriptions used to retrieve shapes within a database will tend to be light, in order to reduce the computation time of the request; they will also provide a broad definition of the shapes, tending to let some tolerance in the definition of the similarity between the shapes. On the other hand, description techniques used to recognize shapes within a database, or to match two shapes, will tend to provide a more detailed description of the shape; this is linked to the level of precision and accuracy that the system will have to provide to the user. This will lead to a competition between description techniques based on their technical performance, such as its efficiency (is it fast or slow) and its discriminative power (is it high or low). Other features of descriptors such as their inner fundamental definition will be an element of comparison for determining which one corresponds to which function.[3]
+This categorization provides a clear overview of the mechanisms that are required in order to manipulate shapes within computational systems. In each of these applications, one will have to determine how shape will be described, what features are required in order to achieve the task. For instance, the descriptions used to retrieve shapes within a database will tend to be light, in order to reduce the computation time of the request; they will also provide a broad definition of the shapes, tending to let some tolerance in the definition of the similarity between the shapes. On the other hand, description techniques used to recognize shapes within a database, or to match two shapes, will tend to provide a more detailed description of the shape; this is linked to the level of precision and accuracy that the system will have to provide to the user. This will lead to a competition between description techniques based on their technical performance, such as its efficiency (is it fast or slow) and its discriminative power (is it high or low). Other features of descriptors such as their inner fundamental definition will be an element of comparison for determining which one corresponds to which function. [3]
 
 ***
 
