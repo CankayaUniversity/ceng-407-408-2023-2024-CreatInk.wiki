@@ -148,21 +148,6 @@ Combining React Native and Python for mobile geospatial applications provides a 
 
 These algorithms help users implement basic visual elements and operations when creating tattoo designs. A user-friendly interface and effective integration of these algorithms contribute to making your application more useful and attractive to users.
 
-### Overview of how image sharpening works:
-
-**Load the image:** Read the image using OpenCV’s imread function and store it in a variable.
-
-**Convert the image to grayscale (optional):** If desired, convert the image to grayscale using OpenCV’s cvtColor function. This step is useful if you want to apply sharpening to the grayscale version of the image.
-
-**Create a sharpening filter/kernel:** Define a kernel, which is a small matrix of values, that highlights edges and fine details. Common sharpening kernels include Laplacian, Unsharp Masking, or High Pass filters.
-
-**Apply the sharpening filter:** Use OpenCV’s filter2D function to apply the sharpening kernel to the image. The filter2D function convolves the kernel with each pixel of the image, enhancing the edges and details.
-
-**Adjust the sharpening strength:** You can control the strength of the sharpening effect by adjusting the values in the kernel. Higher values increase the emphasis on edges, while lower values yield a milder sharpening effect.
-
-**Display the original and sharpened images:** Use OpenCV’s imshow function to display the original and sharpened images side by side. You can also save the sharpened image to a file using the imwrite function.
-
-
 ### Computational Methods for Shape Manipulation
 Shape analysis is important to many modern applications of computing systems, in several fields such as biology, computer-aided design, the military domain, computer vision, entertainment, etc. These applications can be characterized by the following basic problem types:
 
