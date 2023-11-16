@@ -12,10 +12,6 @@ It is reported that it is mostly addressed to Millennials and the younger genera
 For this aim, there are some features that we are going to use and we have researched some information about these features. Such as; shape analysis and manipulation, sharpening blurry image, soft shading to look natural, creating intermediate colors with color conversion algorithm, Creating basic shapes and curves with the vector graphics algorithm. We are gonna apply these algorithms onto our project, so that we will provide these features.
 These researches we have made about image processing will serve us for this purpose. In addition, we will use a special kit that is only for tattoo design. This kit will be a needle kit, not a pen kit. This is how we will simulate tattoo drawings.
 
-## Building a React Native drawing app with PencilKit
-Apple’s PencilKit API is a software framework that allows developers to incorporate the features and functionality of the Apple Pencil into their own applications. PencilKit provides a range of tools and techniques for developers to enable users to draw, sketch, write, and annotate within their apps using the Apple Pencil.
-With features like stroke recognition, handwriting recognition, pressure sensitivity, and tilt detection, the PencilKit API enables a more natural and intuitive experience for users when creating digital drawings, notes, or other forms of hand-written content. PencilKit allows developers to customize the appearance and behavior of the Apple Pencil within their apps, including the type of strokes recognized, the thickness and opacity of lines, and the range of available colors and brushes.
-Although using PencilKit in React Native may require some additional effort, it can offer a valuable and engaging experience for users of mobile apps.
 
 ## Similar Works
 
@@ -81,6 +77,13 @@ Community and Educational Resources: Through Adobe Creative Cloud, Photoshop use
 Automation and Scripting: Photoshop allows users to automate tasks and create customizable scripts to streamline workflows.
 
 These features have made Photoshop a popular tool among a diverse user base for professional editing, graphic design, and various creative projects.
+
+
+## Building a React Native drawing app with PencilKit
+Apple’s PencilKit API is a software framework that allows developers to incorporate the features and functionality of the Apple Pencil into their own applications. PencilKit provides a range of tools and techniques for developers to enable users to draw, sketch, write, and annotate within their apps using the Apple Pencil.
+With features like stroke recognition, handwriting recognition, pressure sensitivity, and tilt detection, the PencilKit API enables a more natural and intuitive experience for users when creating digital drawings, notes, or other forms of hand-written content. PencilKit allows developers to customize the appearance and behavior of the Apple Pencil within their apps, including the type of strokes recognized, the thickness and opacity of lines, and the range of available colors and brushes.
+Although using PencilKit in React Native may require some additional effort, it can offer a valuable and engaging experience for users of mobile apps.
+
 
 ## Algorithms That We Are Going to Use
 
