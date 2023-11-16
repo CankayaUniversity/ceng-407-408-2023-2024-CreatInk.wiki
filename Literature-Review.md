@@ -17,7 +17,7 @@ Apple’s PencilKit API is a software framework that allows developers to incorp
 With features like stroke recognition, handwriting recognition, pressure sensitivity, and tilt detection, the PencilKit API enables a more natural and intuitive experience for users when creating digital drawings, notes, or other forms of hand-written content. PencilKit allows developers to customize the appearance and behavior of the Apple Pencil within their apps, including the type of strokes recognized, the thickness and opacity of lines, and the range of available colors and brushes.
 Although using PencilKit in React Native may require some additional effort, it can offer a valuable and engaging experience for users of mobile apps.
 
-##Similar Works
+## Similar Works
 
 ## InkHunter
 The app includes a selection of designs by different tattoo artists that you can try out virtually via the automagic of smartphone-powered augmented reality placing pixels on your flesh in real-time.
