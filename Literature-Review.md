@@ -189,6 +189,6 @@ This categorization provides a clear overview of the mechanisms that are require
 [11.] https://www.sketch.com/docs/designing/shapes/boolean-operations/ \
 [12.] https://www.sciencedirect.com/topics/computer-science/geometric-transformation \
 [13.] https://academic-accelerator.com/encyclopedia/list-of-common-shading-algorithms \
-[14.] https://www.scaler.com/topics/color-transforms-in-digital-image-processing/ \
+[14.] https://www.scaler.com/topics/color-transforms-in-digital-image-processing/ 
 
 
