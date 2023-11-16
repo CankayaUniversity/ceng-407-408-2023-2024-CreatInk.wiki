@@ -184,7 +184,7 @@ This categorization provides a clear overview of the mechanisms that are require
 [6.] https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/ \
 [7.] https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm \
 [8.] https://www.linkedin.com/pulse/using-react-native-python-mobile-geospatial-uday-kumar-kammari/
-[9.]https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm#:~:text=Bresenham's%20line%20algorithm%20is%20a,straight%20line%20between%20two%20points.\
+[9.]https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm#:~:text=Bresenham's%20line%20algorithm%20is%20a,straight%20line%20between%20two%20points. \
 [10.] https://mmrndev.medium.com/understanding-b%C3%A9zier-curves-f6eaa0fa6c7d \
 [11.] https://www.sketch.com/docs/designing/shapes/boolean-operations/ \
 [12.] https://www.sciencedirect.com/topics/computer-science/geometric-transformation \
