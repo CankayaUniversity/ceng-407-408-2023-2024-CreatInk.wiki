@@ -166,22 +166,17 @@ don’t match the query (for instance for hand print recognition in a database o
 
 This categorization provides a clear overview of the mechanisms that are required in order to manipulate shapes within computational systems. In each of these applications, one will have to determine how shape will be described, what features are required in order to achieve the task. For instance, the descriptions used to retrieve shapes within a database will tend to be light, in order to reduce the computation time of the request; they will also provide a broad definition of the shapes, tending to let some tolerance in the definition of the similarity between the shapes. On the other hand, description techniques used to recognize shapes within a database, or to match two shapes, will tend to provide a more detailed description of the shape; this is linked to the level of precision and accuracy that the system will have to provide to the user. This will lead to a competition between description techniques based on their technical performance, such as its efficiency (is it fast or slow) and its discriminative power (is it high or low). Other features of descriptors such as their inner fundamental definition will be an element of comparison for determining which one corresponds to which function.
 
-
-
-
-
-
 ***
 
 ## REFERENCES
-1. https://blog.logrocket.com/build-react-native-drawing-app-pencilkit/
-2. https://www.dovmemalzemesi.com/blog/icerik/10-dakikada-dovme-igneleri-hakkinda-her-sey
-3. https://www.researchgate.net/publication/281923358_Computational_Methods_for_Shape_Manipulation_in_generation_a_literature_review
-4. https://techcrunch.com/2016/04/06/inkhunter-is-an-ar-app-for-trying-tattoos-before-you-ink-indelibly/
-5. https://medium.com/brush-brushes-for-procreate/mastering-textures-in-procreate-a-beginners-guide-to-enhancing-your-digital-art-f9f81cea43a5
-6. https://tr.wikipedia.org/wiki/Anasayfa
-7. https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/
-8. https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm
-9. https://www.arcjournals.org/pdfs/ijirec/v6-i2/2.pdf
-10. http://www.ibrahimcayiroglu.com/Dokumanlar/GoruntuIsleme/Goruntu_Isleme_Ders_Notlari-2.Hafta.pdf
+[1.] https://blog.logrocket.com/build-react-native-drawing-app-pencilkit/ \
+[2.] https://www.dovmemalzemesi.com/blog/icerik/10-dakikada-dovme-igneleri-hakkinda-her-sey \
+[3.] https://www.researchgate.net/publication/281923358_Computational_Methods_for_Shape_Manipulation_in_generation_a_literature_review \
+[4.] https://techcrunch.com/2016/04/06/inkhunter-is-an-ar-app-for-trying-tattoos-before-you-ink-indelibly/ \
+[5.] https://medium.com/brush-brushes-for-procreate/mastering-textures-in-procreate-a-beginners-guide-to-enhancing-your-digital-art-f9f81cea43a5 \
+[6.] https://tr.wikipedia.org/wiki/Anasayfa \
+[7.] https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/ \
+[8.] https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm \
+[9.] https://www.arcjournals.org/pdfs/ijirec/v6-i2/2.pdf \
+[10.] http://www.ibrahimcayiroglu.com/Dokumanlar/GoruntuIsleme/Goruntu_Isleme_Ders_Notlari-2.Hafta.pdf \
 
