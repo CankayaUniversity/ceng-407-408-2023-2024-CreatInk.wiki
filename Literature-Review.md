@@ -143,8 +143,6 @@ Combining React Native and Python for mobile geospatial applications provides a 
 
 **Volume-based:** This technique represents the shape by its volume or some other measure of its interior space.
 
-***
-
 These algorithms help users implement basic visual elements and operations when creating tattoo designs. A user-friendly interface and effective integration of these algorithms contribute to making your application more useful and attractive to users.
 
 ### Computational Methods for Shape Manipulation
