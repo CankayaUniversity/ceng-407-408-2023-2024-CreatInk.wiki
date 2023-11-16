@@ -175,7 +175,7 @@ This categorization provides a clear overview of the mechanisms that are require
 
 ***
 
-## REFERENCES
+# References
 [1.] https://blog.logrocket.com/build-react-native-drawing-app-pencilkit/ \
 [2.] https://www.dovmemalzemesi.com/blog/icerik/10-dakikada-dovme-igneleri-hakkinda-her-sey \
 [3.] https://www.researchgate.net/publication/281923358_Computational_Methods_for_Shape_Manipulation_in_generation_a_literature_review \
