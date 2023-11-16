@@ -202,5 +202,4 @@ This categorization provides a clear overview of the mechanisms that are require
 [6.] https://tr.wikipedia.org/wiki/Anasayfa \
 [7.] https://www.analyticsvidhya.com/blog/2021/08/sharpening-an-image-using-opencv-library-in-python/ \
 [8.] https://www.tutorialspoint.com/computer_graphics/polygon_filling_algorithm.htm \
-[9.] https://www.arcjournals.org/pdfs/ijirec/v6-i2/2.pdf \
-[10.] http://www.ibrahimcayiroglu.com/Dokumanlar/GoruntuIsleme/Goruntu_Isleme_Ders_Notlari-2.Hafta.pdf
+[9.] https://www.linkedin.com/pulse/using-react-native-python-mobile-geospatial-uday-kumar-kammari/
