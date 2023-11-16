@@ -10,7 +10,7 @@ For an efficient and effective creatINK application, it is important that a usef
 It is reported that it is mostly addressed to Millennials and the younger generation around the world. Applications similar to this image processing project have a worldwide annual industry market budget of $3 Billion.
 
 For this aim, there are some features that we are going to use and we have researched some information about these features. Such as; shape analysis and manipulation, sharpening blurry image, soft shading to look natural, creating intermediate colors with color conversion algorithm, Creating basic shapes and curves with the vector graphics algorithm. We are gonna apply these algorithms onto our project, so that we will provide these features.
-These researches we have made about image processing will serve us for this purpose.
+These researches we have made about image processing will serve us for this purpose. In addition, we will use a special kit that is only for tattoo design. This kit will be a needle kit, not a pen kit. This is how we will simulate tattoo drawings.
 
 ## Building a React Native drawing app with PencilKit
 Apple’s PencilKit API is a software framework that allows developers to incorporate the features and functionality of the Apple Pencil into their own applications. PencilKit provides a range of tools and techniques for developers to enable users to draw, sketch, write, and annotate within their apps using the Apple Pencil.
