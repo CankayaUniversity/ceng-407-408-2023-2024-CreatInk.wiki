@@ -78,13 +78,14 @@ Automation and Scripting: Photoshop allows users to automate tasks and create cu
 
 These features have made Photoshop a popular tool among a diverse user base for professional editing, graphic design, and various creative projects.
 
+## Development Environment
 
-## Building a React Native drawing app with PencilKit
+### Building a React Native drawing app with PencilKit
 Apple’s PencilKit API is a software framework that allows developers to incorporate the features and functionality of the Apple Pencil into their own applications. PencilKit provides a range of tools and techniques for developers to enable users to draw, sketch, write, and annotate within their apps using the Apple Pencil.
 With features like stroke recognition, handwriting recognition, pressure sensitivity, and tilt detection, the PencilKit API enables a more natural and intuitive experience for users when creating digital drawings, notes, or other forms of hand-written content. PencilKit allows developers to customize the appearance and behavior of the Apple Pencil within their apps, including the type of strokes recognized, the thickness and opacity of lines, and the range of available colors and brushes.
 Although using PencilKit in React Native may require some additional effort, it can offer a valuable and engaging experience for users of mobile apps.
 
-## Using React Native and Python for Mobile Geospatial Applications
+### Using React Native and Python for Mobile Geospatial Applications
 
 
 React Native is a popular framework for developing mobile applications, while Python is a versatile programming language often used for geospatial data analysis and processing. Combining the two can provide a powerful solution for building mobile geospatial applications.
@@ -106,7 +107,7 @@ Here's how you can utilize React Native and Python for mobile geospatial applica
 Conclusion:
 Combining React Native and Python for mobile geospatial applications provides a powerful solution for developing feature-rich, cross-platform apps. React Native offers a seamless user interface development experience, while Python's geospatial libraries provide robust data processing and analysis capabilities. The integration of these technologies enables the creation of mobile geospatial applications with functionalities such as map integration, geolocation, geocoding, offline capabilities, spatial data visualization, and more.
 
-## Algorithms That We Can Posibilly Use
+### Algorithms That We Can Posibilly Use
 
 **Bresenham's Line Algorithm:** It is used in drawing a line between two points. It is an effective algorithm to determine each pixel position of the line through mathematical calculations.
 
@@ -147,7 +148,7 @@ Combining React Native and Python for mobile geospatial applications provides a 
 
 These algorithms help users implement basic visual elements and operations when creating tattoo designs. A user-friendly interface and effective integration of these algorithms contribute to making your application more useful and attractive to users.
 
-## Overview of how image sharpening works:
+### Overview of how image sharpening works:
 
 **Load the image:** Read the image using OpenCV’s imread function and store it in a variable.
 
@@ -162,7 +163,7 @@ These algorithms help users implement basic visual elements and operations when 
 **Display the original and sharpened images:** Use OpenCV’s imshow function to display the original and sharpened images side by side. You can also save the sharpened image to a file using the imwrite function.
 
 
-## Computational Methods for Shape Manipulation
+### Computational Methods for Shape Manipulation
 Shape analysis is important to many modern applications of computing systems, in several fields such as biology, computer-aided design, the military domain, computer vision, entertainment, etc. These applications can be characterized by the following basic problem types:
 
 **Matching:** to be able to compute the similarity between two shape models and characterize their differences,
