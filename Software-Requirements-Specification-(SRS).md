@@ -225,7 +225,7 @@ Capability to extract applied drawing models.
 
 * Models should be categorized and searchable for user convenience.
 
-**4.Non-Functional Requirements:**
+**Non-Functional Requirements:**
 
 * Model retrieval should take less than 3 seconds.
 
@@ -233,7 +233,7 @@ Capability to extract applied drawing models.
 
 These requirements serve as a foundation for further detailed specifications, helping guide the development and ensure the successful implementation of the outlined features.
 
-# General Non-Functional Requirements:
+# 4.General Non-Functional Requirements:
 
 ## 4.1 Performance
 
