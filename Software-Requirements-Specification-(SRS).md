@@ -36,7 +36,7 @@ A secure identity verification process ensures the authenticity of user accounts
 Users can upload and manage their photos or open a blank page within the application.
 
 
-## 2.6 Personal Menu
+# 2.6 Personal Menu
 
 ## 2.6.1 Personal Page
 
