@@ -30,14 +30,14 @@ Upon successful login, users are directed to the main page.
 
 A secure identity verification process ensures the authenticity of user accounts.
 
-# 2.5 Photo Management
+## 2.5 Photo Management
 
 ## 2.5.1 Import Photo
 
 Users can upload and manage their photos within the application.
 
 
-# 2.6 Personal Menu
+## 2.6 Personal Menu
 
 ## 2.6.1 Personal Page
 
