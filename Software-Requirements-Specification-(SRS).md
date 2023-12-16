@@ -12,7 +12,7 @@ The purpose of this SRS is to define the requirements of CreatInk systematically
 
 CreatInk aims to deliver a robust and user-centric environment for various tasks, including user authentication, photo import, drawing capabilities, and personalized user interactions.
 
-# 2. User Authentication
+# 2. Application Features
 
 ## 2.1 Register
 
@@ -30,73 +30,71 @@ Upon successful login, users are directed to the main page.
 
 A secure identity verification process ensures the authenticity of user accounts.
 
-# 3. Photo Management
+# 2.5 Photo Management
 
-## 3.1 Import Photo
+## 2.5.1 Import Photo
 
 Users can upload and manage their photos within the application.
 
 
-# 4. Personal Menu
+# 2.6 Personal Menu
 
-## 4.1 Personal Page
+## 2.6.1 Personal Page
 
 A dedicated space for users to personalize their profiles and view their information.
 
-## 4.2 Yaptıklarım (My Activities)
+## 2.6.2 Yaptıklarım (My Activities)
 
 Users can track and manage their activities within the application.
 
-## 4.3 Customers
+## 2.6.3 Customers
 
 A feature allowing users to interact with and manage customer information.
 
-## 4.4 Calendar
+## 2.6.4 Calendar
 
 A calendar function to schedule and organize events or tasks.
 
-## 4.5 Settings
+## 2.6.5 Settings
 
 Users can customize application settings to suit their preferences.
 
-## 4.6 Log Out
+## 2.6.6 Log Out
 
 An option for users to securely log out of their accounts.
 
-# 5. Drawing Kit
+# 2.7 Drawing Kit
 
-## 5.1 Pencil Kit
+## 2.7.1 Pencil Kit
 
 A drawing tool with a variety of pencil options for creative expression.
 
-## 5.2 İğne Kiti (Needle Kit)
+## 2.7.2 İğne Kiti (Needle Kit)
 
 A toolset for precise and intricate drawing capabilities.
 
-# 6. Side Menu
+# 2.8 Side Menu
 
-## 6.1 Katmanlar (Layers)
+## 2.8.1 Katmanlar (Layers)
 
 Users can manage and organize drawing layers effectively.
 
-## 6.2 Netleştir (Sharpen)
+## 2.8.2 Netleştir (Sharpen)
 
 A feature to enhance the clarity and precision of drawings.
 
 
-## 6.3 Modeli Al (Get Model)
+## 2.9.1 Modeli Al (Get Model)
 
 Access to pre-existing drawing models for user convenience.
 
-## 6.4 Modeli Çıkar (Remove Model)
+## 2.9.2 Modeli Çıkar (Remove Model)
 
 Capability to remove or reset applied drawing models.
 
 # 3.FUNCTIONAL AND NONFUNCTIONAL REQUIREMENTS
 
-# 2. User Authentication
-
-## 2.1 Register
+## 3.1 Register
 
 **Functional Requirements:**
 
@@ -112,7 +110,7 @@ Capability to remove or reset applied drawing models.
 
 * The system should use industry-standard encryption algorithms to secure user passwords.
 
-## 2.2 Login
+## 3.2 Login
 
 **Functional Requirements:**
 
@@ -128,7 +126,7 @@ Capability to remove or reset applied drawing models.
 
 
 
-## 2.4 Kimlik Doğrulama (Identity Verification)
+## 3.3 Kimlik Doğrulama (Identity Verification)
 
 **Functional Requirements:**
 
@@ -142,9 +140,9 @@ Capability to remove or reset applied drawing models.
 
 * The verification process should not exceed 2 minutes.
 
-# 3. Photo Management
+# 3.4 Photo Management
 
-## 3.1 Import Photo
+## 3.4.1 Import Photo
 
 **Functional Requirements:**
 
@@ -158,9 +156,9 @@ Capability to remove or reset applied drawing models.
 
 * Photo upload/download time should be minimized, aiming for an average of 5 seconds.
 
-# 4. Personal Menu
+# 3.5 Personal Menu
 
-## 4.1 Personal Page
+## 3.5.1 Personal Page
 
 **Functional Requirements:**
 
@@ -174,7 +172,7 @@ Capability to remove or reset applied drawing models.
 
 * The system should support profile pictures up to 2MB in size.
 
-## 4.5 Settings
+## 3.5.2 Settings
 
 **Functional Requirements:**
 
@@ -188,9 +186,9 @@ Capability to remove or reset applied drawing models.
 
 * The system should support at least two customizable themes.
 
-# 5. Drawing Kit
+# 3.6 Drawing Kit
 
-## 5.1 Pencil Kit
+## 3.6.1 Pencil Kit
 
 **Functional Requirements:**
 
@@ -204,9 +202,9 @@ Capability to remove or reset applied drawing models.
 
 * The undo/redo history should be saved for at least the last 10 actions.
 
-# 6. Side Menu
+# 3.7 Side Menu
 
-## 6.1 Katmanlar (Layers)
+## 3.7.1 Katmanlar (Layers)
 
 **Functional Requirements:**
 
@@ -220,7 +218,7 @@ Capability to remove or reset applied drawing models.
 
 * The system should support a minimum of 10 layers per drawing.
 
-## 6.3 Modeli Al (Get Model)
+## 3.8 Modeli Al (Get Model)
 
 **Functional Requirements:**
 
@@ -228,7 +226,7 @@ Capability to remove or reset applied drawing models.
 
 * Models should be categorized and searchable for user convenience.
 
-**Non-Functional Requirements:**
+**4.Non-Functional Requirements:**
 
 * Model retrieval should take less than 3 seconds.
 
@@ -238,31 +236,31 @@ These requirements serve as a foundation for further detailed specifications, he
 
 # General Non-Functional Requirements:
 
-## 1. Performance
+## 4.1 Performance
 
 * The system should be able to handle a concurrent user load of at least 1000 users without significant degradation in response time.
 
 * All features should maintain responsiveness with a latency of less than 1 second.
 
-## 2. Scalability
+## 4.2 Scalability
 
 * The application should be designed to scale horizontally to accommodate increased user demand.
 
 * Scalability tests should be conducted to ensure the system can handle up to 10,000 registered users.
 
-## 3. Reliability
+## 4.3 Reliability
 
 * The system should have a minimum uptime of 99.5%.
 
 * In the event of a system failure, the application should recover within 5 minutes.
 
-## 4. Usability
+## 4.4 Usability
 
 * The user interface should adhere to accessibility standards, ensuring usability for individuals with disabilities.
 
 * The application should provide clear and user-friendly error messages.
 
-## 5. Compatibility
+## 4.5 Compatibility
 
 * The application should be compatible with the latest versions of popular web browsers (Chrome, Firefox, Safari, Edge).
 
@@ -270,7 +268,7 @@ These requirements serve as a foundation for further detailed specifications, he
 
 
 
-# 4.Use Case- UML
+# 5.Use Case- UML
 
 
 
@@ -286,8 +284,8 @@ These requirements serve as a foundation for further detailed specifications, he
 
 
 
-## 4.1. Use cases
-### 4.1.1  Description of Use Cases
+## 5.1. Use cases
+### 5.1.1  Description of Use Cases
 
 ## 1-Use Case: Register 
 
