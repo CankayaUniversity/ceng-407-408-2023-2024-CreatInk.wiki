@@ -30,11 +30,10 @@ Upon successful login, users are directed to the main page.
 
 A secure identity verification process ensures the authenticity of user accounts.
 
-## 2.5 Photo Management
 
-## 2.5.1 Import Photo
+## 2.5 Creating a new project
 
-Users can upload and manage their photos within the application.
+Users can upload and manage their photos or open a blank page within the application.
 
 
 ## 2.6 Personal Menu
@@ -88,9 +87,9 @@ A feature to enhance the clarity and precision of drawings.
 
 Access to pre-existing drawing models for user convenience.
 
-## 2.9.2 Modeli Çıkar (Remove Model)
+## 2.9.2 Modeli Çıkar (Extract Model)
 
-Capability to remove or reset applied drawing models.
+Capability to extract applied drawing models.
 
 # 3.FUNCTIONAL AND NONFUNCTIONAL REQUIREMENTS
 
@@ -140,15 +139,15 @@ Capability to remove or reset applied drawing models.
 
 * The verification process should not exceed 2 minutes.
 
-# 3.4 Photo Management
-
-## 3.4.1 Import Photo
+## 3.4 Creating a new project
 
 **Functional Requirements:**
 
+* Users can open a blank page.
+
 * Users can upload photos in common formats (e.g., JPEG, PNG).
 
-* The system should provide feedback on successful or unsuccessful photo uploads.
+* The system should provide feedback on successful or unsuccessful photo uploads or opening a blank page.
 
 **Non-Functional Requirements:**
 
@@ -156,9 +155,9 @@ Capability to remove or reset applied drawing models.
 
 * Photo upload/download time should be minimized, aiming for an average of 5 seconds.
 
-# 3.5 Personal Menu
+# 3.5 View Personal Menu
 
-## 3.5.1 Personal Page
+## 3.5.1 View Personal Page
 
 **Functional Requirements:**
 
@@ -172,7 +171,7 @@ Capability to remove or reset applied drawing models.
 
 * The system should support profile pictures up to 2MB in size.
 
-## 3.5.2 Settings
+## 3.5.2 View Settings
 
 **Functional Requirements:**
 
@@ -186,9 +185,9 @@ Capability to remove or reset applied drawing models.
 
 * The system should support at least two customizable themes.
 
-# 3.6 Drawing Kit
+# 3.6 Opening Drawing Kit
 
-## 3.6.1 Pencil Kit
+## 3.6.1 View Pencil Kit
 
 **Functional Requirements:**
 
@@ -202,9 +201,9 @@ Capability to remove or reset applied drawing models.
 
 * The undo/redo history should be saved for at least the last 10 actions.
 
-# 3.7 Side Menu
+# 3.7 View Side Menu
 
-## 3.7.1 Katmanlar (Layers)
+## 3.7.1 Katman oluştur (Create Layers)
 
 **Functional Requirements:**
 
@@ -406,7 +405,7 @@ User Registration: The unregistered user accesses the registration page of the a
 
  * If the entered username/email or password is incorrect during login, the system provides an error message, prompting the user to enter valid credentials. Exceptional Flow: If there are issues with the authentication process (e.g., server errors, inability to generate a token), the system provides an appropriate error message and guides the user on how to proceed. Security Considerations: Passwords are securely hashed and salted before comparison. The login page, as well as subsequent authenticated requests, should use secure channels (e.g., HTTPS) to protect against eavesdropping. Tokens are generated securely and have a limited expiration time for enhanced security. The system should implement measures to protect against brute-force attacks (e.g., account lockout after multiple failed login attempts). This use case description outlines the entire user authentication process, covering both user registration and login, with a focus on ensuring security and successful user access to the system.
 
-## 5-Use Case:Import Photo
+## 5-Use Case: Creating new project
 
 ### Actors:
 
@@ -418,7 +417,7 @@ User Registration: The unregistered user accesses the registration page of the a
 
 ### Postconditions:
 
-* The user's photo is successfully imported and stored in the system.
+* The user opens a blank page successfully in the system.
 
 ### Main Flow:
 
@@ -476,7 +475,7 @@ This use case description outlines the steps involved in the "Import Photo" func
 
 # 6-Personal Menu
 
-## 6.1-Use Case: Personal Page
+## 6.1-Use Case: View Personal Page
 
 ### Actors:
 
@@ -505,7 +504,7 @@ This use case description outlines the steps involved in the "Import Photo" func
 * The user cannot retrieve a pre-existing username during customization.
 
 
-## 6.2-Use Case: My Activities
+## 6.2-Use Case: View My Activities
 
 ### Actors:·        
 
@@ -538,7 +537,7 @@ This use case description outlines the steps involved in the "Import Photo" func
 
 
 
-## 6.3-Use Case: Customers
+## 6.3-Use Case: View Customers
 
 ### Actors:
 
@@ -572,7 +571,7 @@ This use case description outlines the steps involved in the "Import Photo" func
 
 * If the entered username/email or password is incorrect, the system provides an error message, prompting the user to enter valid credentials.
 
-## 6.4-Use Case: Calendar
+## 6.4-Use Case: View Calendar
 
 ### Actors:
 
@@ -606,7 +605,7 @@ This use case description outlines the steps involved in the "Import Photo" func
 
 * If there are issues saving or retrieving calendar events (e.g., server errors), the system should provide appropriate error messages and guide the user on how to proceed.
 
-## 6.5 Use Case: Settings
+## 6.5 Use Case: View Settings
 
 ### Actors:
 
@@ -638,7 +637,7 @@ This use case description outlines the steps involved in the "Import Photo" func
 
 * If there are issues saving the updated settings (e.g., database errors), the system should provide appropriate error messages and guide the user on how to proceed.
 
-## 6.6 Use Case: Log Out
+## 6.6 Use Case: Logging Out
 
 ### Actors:
 
@@ -667,7 +666,7 @@ This use case description outlines the steps involved in the "Import Photo" func
 * If the user chooses not to log out after the confirmation prompt, the system returns to the main page, maintaining the current session.
 
 
-## 7.1-Use Case: Pencil Kit
+## 7.1-Use Case: View Pencil Kit
 
 ### Actors:·        
 
@@ -697,7 +696,7 @@ kit.
 
 ### Alternate Flow:
 
-## 7.2-Use Case: Needle Kit
+## 7.2-Use Case: View Needle Kit
 
 ### Actors:·        
 
@@ -725,7 +724,7 @@ kit.
 
 ### Alternate Flow:
 
-# 8- Use Case:Side Menu
+# 8- Use Case: View Side Menu
 
 ### Actors:
 
@@ -743,7 +742,7 @@ kit.
 
 1. The user registers or logs in to the system
 
-2. The user is directed to the homepage, where they choose between 'Import Photo' or 'Blank Photo' options
+2. The user is directed to the homepage, where they choose 'Blank Page' option
 
 3. The user navigates to the drawing page
 
@@ -754,7 +753,7 @@ kit.
 * If the user encounters an issue with the side menu's functionality (e.g., menu options not loading, unexpected behavior), the system provides an error message and guides the user on how to proceed.
 
 
-## 8.1 Use Case:Layers
+## 8.1 Use Case: Creating Layers
 
 ### Actors:
 
@@ -772,7 +771,7 @@ kit.
 
 1. The user registers or logs in to the system
 
-2. The user is directed to the homepage, where they choose between 'Import Photo' or 'Blank Photo' options
+2. The user is directed to the homepage, where they choose 'Blank Page' option
 
 3. The user navigates to the drawing page
 
@@ -803,7 +802,7 @@ kit.
 
 1. The user registers or logs in to the system
 
-2. The user is directed to the homepage, where they choose between 'Import Photo' or 'Blank Photo' options
+2. The user is directed to the homepage, where they choose 'Blank Page' option
 
 3. The user navigates to the drawing page
 
@@ -833,7 +832,7 @@ kit.
 
 1. The user registers or logs in to the system
 
-2. The user is directed to the homepage, where they choose between 'Import Photo' or 'Blank Photo' options
+2. The user is directed to the homepage, where they choose 'Blank Page' option
 
 3. The user navigates to the drawing page
 
@@ -866,7 +865,7 @@ kit.
 
 1. The user registers or logs in to the system
 
-2. The user is directed to the homepage, where they choose between 'Import Photo' or 'Blank Photo' options
+2. The user is directed to the homepage, where they choose 'Blank Page' option
 
 3. The user navigates to the drawing page
 
