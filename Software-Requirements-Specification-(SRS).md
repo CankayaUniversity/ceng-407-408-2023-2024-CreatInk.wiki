@@ -91,7 +91,7 @@ Access to pre-existing drawing models for user convenience.
 
 Capability to extract applied drawing models.
 
-# 3.FUNCTIONAL AND NONFUNCTIONAL REQUIREMENTS
+# 3.Funtional and Nonfunctional Requirements
 
 ## 3.1 Register
 
@@ -267,7 +267,7 @@ These requirements serve as a foundation for further detailed specifications, he
 
 
 
-# 5.Use Cases
+# 5. Use Cases
 
 ### Use Case: Register
 
@@ -325,17 +325,17 @@ These requirements serve as a foundation for further detailed specifications, he
 
 **Main Flow:**
 
-1.The user accesses the login page of the application.
+1. The user accesses the login page of the application.
 
-2.The system presents a login form with fields for the username/email and password.
+2. The system presents a login form with fields for the username/email and password.
 
-3.The user enters their registered username/email and password.
+3. The user enters their registered username/email and password.
 
-4.The system authenticates the user's credentials.
+4. The system authenticates the user's credentials.
 
-5.If authentication is successful, the system logs in the user and redirects them to the main page.
+5. If authentication is successful, the system logs in the user and redirects them to the main page.
 
-6.The user gains access to their personalized dashboard.
+6. The user gains access to their personalized dashboard.
 
 **Alternate Flow:**
 
@@ -871,7 +871,7 @@ If the user chooses an option other than 'Sharpaning,' they can return to the si
 
 ***
 
-# 6.Data Dictionary
+# 6. Data Dictionary
 
 ### User Description: Represents an individual registered in the system. Attributes: 
 
@@ -919,11 +919,7 @@ Language: User's preferred language. These are simplified data dictionary entrie
 
 
 
-# 7.Contributors
-
- 
-
- 
+# 7. Contributors
 
 | Chapter | Representative |
 |---------|----------------|
