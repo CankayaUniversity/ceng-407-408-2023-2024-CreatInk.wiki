@@ -155,9 +155,9 @@ Capability to extract applied drawing models.
 
 * Photo upload/download time should be minimized, aiming for an average of 5 seconds.
 
-# 3.5 View Personal Menu
+## 3.5 View Personal Menu
 
-## 3.5.1 View Personal Page
+### 3.5.1 View Personal Page
 
 **Functional Requirements:**
 
@@ -171,7 +171,7 @@ Capability to extract applied drawing models.
 
 * The system should support profile pictures up to 2MB in size.
 
-## 3.5.2 View Settings
+### 3.5.2 View Settings
 
 **Functional Requirements:**
 
@@ -185,9 +185,9 @@ Capability to extract applied drawing models.
 
 * The system should support at least two customizable themes.
 
-# 3.6 Opening Drawing Kit
+## 3.6 Opening Drawing Kit
 
-## 3.6.1 View Pencil Kit
+### 3.6.1 View Pencil Kit
 
 **Functional Requirements:**
 
@@ -201,9 +201,9 @@ Capability to extract applied drawing models.
 
 * The undo/redo history should be saved for at least the last 10 actions.
 
-# 3.7 View Side Menu
+## 3.7 View Side Menu
 
-## 3.7.1 Katman oluştur (Create Layers)
+### 3.7.1 Katman oluştur (Create Layers)
 
 **Functional Requirements:**
 
