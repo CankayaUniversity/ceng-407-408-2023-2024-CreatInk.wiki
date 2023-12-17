@@ -267,40 +267,24 @@ These requirements serve as a foundation for further detailed specifications, he
 
 
 
-# 5.Use Case- UML
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# 5.Use Case - UML
 ## 5.1. Use cases
-### 5.1.1  Description of Use Cases
 
-## 1-Use Case: Register 
+### Use Case: Register
 
-### Actors:    
+**Actors:**
 
 * User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is not registered in the system.
 
-### Postconditions:
+**Postconditions:**
 
 * The user has a registered account in the system.
 
-### Main Flow:
+**Main Flow:**
 
 1. The user accesses the registration page of the application.
 
@@ -320,27 +304,27 @@ These requirements serve as a foundation for further detailed specifications, he
 
 9. The user is now able to log in using the registered credentials.
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * If the chosen username is not unique or the email format is incorrect, the system provides appropriate error messages, prompting the user to correct the information.
 
+***
 
+### Use Case: Log In
 
-## 2-Use Case: Log In
-
-### Actors:
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is registered in the system.
 
-### Postconditions:
+**Postconditions:**
 
 * The user is successfully logged into the system.
 
-### Main Flow:
+**Main Flow:**
 
 1.The user accesses the login page of the application.
 
@@ -354,84 +338,90 @@ These requirements serve as a foundation for further detailed specifications, he
 
 6.The user gains access to their personalized dashboard.
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * If the entered username/email or password is incorrect, the system provides an error message, prompting the user to enter valid credentials.
 
+***
 
-#### 3-Use Case: Entering Page
+### Use Case: Entering Page
 
-### Actors:
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is successfully logged into the system.
 
-### Postconditions:
+**Postconditions:**
 
 * The user is on the main page of the application.
 
-### Main Flow:
+**Main Flow:**
 
-1.After successful login, the system redirects the user to the main page/dashboard.
+1. After successful login, the system redirects the user to the main page/dashboard.
 
 2. The main page displays relevant information, user activities, and navigation options.
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * If there are specific notifications or messages for the user, the system highlights them on the main page.
 
-## 4-Use Case: Authentication
+***
 
-### Actors:
+### Use Case: Authentication
+
+**Actors:**
 
 * Unregistered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is not currently authenticated.
 
-### Postconditions:
+**Postconditions:**
 
 * The user is successfully authenticated and gains access to the system.
 
-### Main Flow:
+**Main Flow:**
 
-User Registration: The unregistered user accesses the registration page of the application. The system presents a registration form with fields for a unique username, a valid email address, and a password. The user fills in the required information. The system validates the uniqueness of the chosen username and checks the email format. If validation is successful, the system prompts the user to complete the registration. The user submits the registration form. The system securely stores the user's credentials, including the encrypted password, and creates a new account. A confirmation message is displayed, indicating successful registration. The user is now able to log in using the registered credentials. User Login: The registered user accesses the login page of the application. The system presents a login form with fields for the username/email and password. The user enters their registered username/email and password. The system validates the user's credentials against the stored information in the User table. If the credentials are valid: The system generates a new authentication token. The token is associated with the user in the Authentication Token table. The token and its expiration date are sent to the user. The user receives the token and stores it securely (e.g., in a secure cookie or local storage). Subsequent authenticated requests from the user include the token in the request header.
+* User Registration: The unregistered user accesses the registration page of the application. The system presents a registration form with fields for a unique username, a valid email address, and a password. The user fills in the required information. The system validates the uniqueness of the chosen username and checks the email format. If validation is successful, the system prompts the user to complete the registration. The user submits the registration form. The system securely stores the user's credentials, including the encrypted password, and creates a new account. A confirmation message is displayed, indicating successful registration. The user is now able to log in using the registered credentials. User Login: The registered user accesses the login page of the application. The system presents a login form with fields for the username/email and password. The user enters their registered username/email and password. The system validates the user's credentials against the stored information in the User table.
+If the credentials are valid: The system generates a new authentication token. The token is associated with the user in the Authentication Token table. The token and its expiration date are sent to the user. The user receives the token and stores it securely (e.g., in a secure cookie or local storage). Subsequent authenticated requests from the user include the token in the request header.
 
-### Alternate Flow:
+**Alternate Flow:**
 
- * If the entered username/email or password is incorrect during login, the system provides an error message, prompting the user to enter valid credentials. Exceptional Flow: If there are issues with the authentication process (e.g., server errors, inability to generate a token), the system provides an appropriate error message and guides the user on how to proceed. Security Considerations: Passwords are securely hashed and salted before comparison. The login page, as well as subsequent authenticated requests, should use secure channels (e.g., HTTPS) to protect against eavesdropping. Tokens are generated securely and have a limited expiration time for enhanced security. The system should implement measures to protect against brute-force attacks (e.g., account lockout after multiple failed login attempts). This use case description outlines the entire user authentication process, covering both user registration and login, with a focus on ensuring security and successful user access to the system.
+* If the entered username/email or password is incorrect during login, the system provides an error message, prompting the user to enter valid credentials. Exceptional Flow: If there are issues with the authentication process (e.g., server errors, inability to generate a token), the system provides an appropriate error message and guides the user on how to proceed. Security Considerations: Passwords are securely hashed and salted before comparison. The login page, as well as subsequent authenticated requests, should use secure channels (e.g., HTTPS) to protect against eavesdropping. Tokens are generated securely and have a limited expiration time for enhanced security. The system should implement measures to protect against brute-force attacks (e.g., account lockout after multiple failed login attempts). This use case description outlines the entire user authentication process, covering both user registration and login, with a focus on ensuring security and successful user access to the system.
 
-## 5-Use Case: Creating new project
+***
 
-### Actors:
+### Use Case: Creating new project
+
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is successfully logged into the system.
 
-### Postconditions:
+**Postconditions:**
 
 * The user opens a blank page successfully in the system.
 
-### Main Flow:
+**Main Flow:**
 
-Accessing Import Photo Feature:
+* Accessing Import Photo Feature:
 
 The user navigates to the "Import Photo" section within the application.
 
-Selecting Photo to Import:
+* Selecting Photo to Import:
 
 The system presents an interface for selecting a photo file from the user's device.
 
 The user clicks on the "Upload" or "Select File" button.
 
-Uploading Photo:
+* Uploading Photo:
 
 The system validates that the selected file is an acceptable photo format (e.g., JPEG, PNG).
 
@@ -439,7 +429,7 @@ If the file format is valid, the system proceeds with the upload process.
 
 The user may have the option to add additional details or metadata for the imported photo.
 
-Processing and Storing Photo:
+* Processing and Storing Photo:
 
 The system processes the photo, ensuring that it meets any specified size or resolution requirements.
 
@@ -447,17 +437,17 @@ The photo is stored in a secure and organized manner within the system's storage
 
 The system associates the photo with the user's account, linking it to their profile.
 
-Confirmation and Display:
+* Confirmation and Display:
 
 The system provides a confirmation message indicating the successful import of the photo.
 
 The imported photo is displayed within the user's personal space or profile, depending on the application's design.
 
-### Alternate Flow:
+**Alternate Flow:**
 
 If the selected file is not a valid photo format, the system provides an error message, prompting the user to select a valid photo file.
 
-Exceptional Flow:
+**Exceptional Flow:**
 
 If there are issues with the photo upload process (e.g., server errors, insufficient storage), the system provides an appropriate error message and guides the user on how to proceed.
 
@@ -469,54 +459,50 @@ Access to the user's uploaded photos should be restricted to authorized users an
 
 This use case description outlines the steps involved in the "Import Photo" functionality, emphasizing the user's interaction with the system to upload, process, and store photos securely.
 
+***
 
+### Use Case: View Personal Page
 
-
-
-# 6-Personal Menu
-
-## 6.1-Use Case: View Personal Page
-
-### Actors:
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is registered in the system.
 
-### Postconditions:·        
+**Postconditions:**      
 
-* Registered users can
+* Registered users can:
+Personalize the information in their profile and see their own information.
 
-* Personalize the information in their profile and see their own information.
+**Main Flow:**
 
-### Main Flow:
-
-1.The user navigates to the "Personal Page" section within the personal menu.
+1. The user navigates to the "Personal Page" section within the personal menu.
 
 2. The system will show the page showing the user's information.
 
 3. The user can personalize the information in own profile.
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * The user cannot retrieve a pre-existing username during customization.
 
+***
 
-## 6.2-Use Case: View My Activities
+### Use Case: View My Activities
 
-### Actors:·        
+**Actors:**        
 
 * Registered User
 
-### Preconditions:·       
+**Preconditions:**
 
 * The user is registered in the system.
 
 * The user must have previously performed activity within the application.
 
-### Postconditions:      
+**Postconditions:**
 
 * Registered users can see and manage their own activities.
 
@@ -528,98 +514,99 @@ This use case description outlines the steps involved in the "Import Photo" func
 
 3. The user can delete or edit own activities.
 
-### Alternate Flow:
-
-·        
+**Alternate Flow:**    
 
 * If the user has not done any activity before, the user cannot see the page.
 
+***
 
+### Use Case: View Customers
 
-
-## 6.3-Use Case: View Customers
-
-### Actors:
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is registered in the system.
 
-### Postconditions:
+**Postconditions:**
 
-*        View and manage customer information.
+* View and manage customer information.
 
-### Main Flow:
+**Main Flow:**
 
-1.The user navigates to the "Customers" section within the personal menu.
+1. The user navigates to the "Customers" section within the personal menu.
 
-2.The system presents a list of customers associated with the user's account.
+2. The system presents a list of customers associated with the user's account.
 
-3.The user can perform various actions, such as:
+3. The user can perform various actions, such as:
 
-4.View customer details (name, contact information, etc.).
+4. View customer details (name, contact information, etc.).
 
-5.Add a new customer to the list.
+5. Add a new customer to the list.
 
-6.Edit existing customer information.
+6. Edit existing customer information.
 
-7.Delete a customer from the list.
+7. Delete a customer from the list.
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * If the entered username/email or password is incorrect, the system provides an error message, prompting the user to enter valid credentials.
 
-## 6.4-Use Case: View Calendar
+***
 
-### Actors:
+### Use Case: View Calendar
+
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is registered in the system.
 
-### Postconditions:
+**Postconditions:**
 
-*     View and manage appointment information about customers.
+* View and manage appointment information about customers.
 
-### Main Flow:
+**Main Flow:**
 
-1.The user navigates to the "Calendar" section within the personal menu.
+1. The user navigates to the "Calendar" section within the personal menu.
 
-2.The system displays a visual representation of the user's schedule with existing events.
+2. The system displays a visual representation of the user's schedule with existing events.
 
-3.The user can:
+3. The user can:
 
-4.View details of specific events.
+4. View details of specific events.
 
-5.Add new events with details such as title, date, time, and location.
+5. Add new events with details such as title, date, time, and location.
 
-6.Edit or delete existing events.
+6. Edit or delete existing events.
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * If the user has no scheduled events, the system may display a message indicating that the calendar is empty.
 
 * If there are issues saving or retrieving calendar events (e.g., server errors), the system should provide appropriate error messages and guide the user on how to proceed.
 
-## 6.5 Use Case: View Settings
+***
 
-### Actors:
+### Use Case: View Settings
+
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is successfully logged into the system.
 
-### Postconditions:
+**Postconditions:**
 
 * The user's application settings are updated according to the changes made.
 
-### Main Flow:
+**Main Flow:**
 
 * The user navigates to the "Settings" section within the personal menu.
 
@@ -629,90 +616,90 @@ This use case description outlines the steps involved in the "Import Photo" func
 
 * The system applies the changes immediately or prompts the user to confirm the modifications.
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * If there are no changes made by the user, the system does not alter the existing settings.
 
-### Exceptional Flow:
+**Exceptional Flow:**
 
 * If there are issues saving the updated settings (e.g., database errors), the system should provide appropriate error messages and guide the user on how to proceed.
 
-## 6.6 Use Case: Logging Out
+***
 
-### Actors:
+### Use Case: Logging Out
+
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is logged into the system.
 
-### Postconditions:
+**Postconditions:**
 
 * The user is successfully logged out, and the session is terminated.
 
-### Main Flow:
+**Main Flow:**
 
-1.The user navigates to the "Log Out" option within the personal menu.
+1. The user navigates to the "Log Out" option within the personal menu.
 
-2.The system prompts the user to confirm the log-out action.
+2. The system prompts the user to confirm the log-out action.
 
-3.The user confirms the log-out action.
+3. The user confirms the log-out action.
 
-4.The system terminates the user's session, clearing any stored session data.
+4. The system terminates the user's session, clearing any stored session data.
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * If the user chooses not to log out after the confirmation prompt, the system returns to the main page, maintaining the current session.
 
+***
 
-## 7.1-Use Case: View Pencil Kit
+### Use Case: View Pencil Kit
 
-### Actors:·        
+**Actors:**
 
 * Registered User
 
-### Preconditions:·        
+**Preconditions:**
 
 * The user is registered in the system.
 
-### Postconditions:·        
+**Postconditions:**  
 
 * The user can draw with the pencil kit.
 
-### Main Flow:
+**Main Flow:**
 
-1.The user navigates to the "Pencil Kit" section within the drawing kit menu.
+1. The user navigates to the "Pencil Kit" section within the drawing kit menu.
 
 2. The system will open a page where users can design tattoos with the pen kit.
 
-3. The user will be able to choose the pen type, color and size wants from the pen
-
-kit.
+3. The user will be able to choose the pen type, color and size wants from the pen kit.
 
 4. The user will be able to draw her design with the pencil kit he/she chooses.
 
 5. The user will be able to save the design user has drawn.
 
-### Alternate Flow:
 
-## 7.2-Use Case: View Needle Kit
+### Use Case: View Needle Kit
 
-### Actors:·        
+**Actors:**
 
 * Registered User
 
-### Preconditions:·        
+**Preconditions:**
 
 * The user is registered in the system.
 
-### Postconditions:·        
+**Postconditions:**
 
 * The user can draw with the needle kit.
 
-### Main Flow:
+**Main Flow:**
 
-1.The user navigates to the "Needle Kit" section within the drawing kit menu.
+1. The user navigates to the "Needle Kit" section within the drawing kit menu.
 
 2. The system will open a page where users can design tattoos with the needle kit.
 
@@ -722,23 +709,23 @@ kit.
 
 5. The user will be able to save the design user has drawn.
 
-### Alternate Flow:
+***
 
-# 8- Use Case: View Side Menu
+### Use Case: View Side Menu
 
-### Actors:
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is logged into the system.
 
-### Postconditions:
+**Postconditions:**
 
 * User successfully logged into the side menu
 
-### Main Flow:
+**Main Flow:**
 
 1. The user registers or logs in to the system
 
@@ -748,26 +735,27 @@ kit.
 
 4. The user accesses the side menu from the drawing page
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * If the user encounters an issue with the side menu's functionality (e.g., menu options not loading, unexpected behavior), the system provides an error message and guides the user on how to proceed.
 
+***
 
-## 8.1 Use Case: Creating Layers
+### Use Case: Creating Layers
 
-### Actors:
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is logged into the system.
 
-### Postconditions:
+**Postconditions:**
 
 * The user successfully entered the layers menu
 
-### Main Flow:
+**Main Flow:**
 
 1. The user registers or logs in to the system
 
@@ -779,26 +767,27 @@ kit.
 
 5. The user enters the layers menu
 
-### Alternate Flow:
+**Alternate Flow:**
 
 * If the user chooses an option other than 'Layers,' they can return to the side menu
 
+***
 
-## 8.2 Use Case:Sharpaning
+### Use Case: Sharpaning
 
-### Actors:
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is logged into the system.
 
-### Postconditions:
+**Postconditions:**
 
 * The user successfully entered the sharpaning menu
 
-### Main Flow:
+**Main Flow:**
 
 1. The user registers or logs in to the system
 
@@ -810,25 +799,28 @@ kit.
 
 5. The user enters the sharpaning menu
 
-### Alternate Flow: If the user chooses an option other than 'Sharpaning,' they can return to the side menu
+**Alternate Flow:** 
 
+If the user chooses an option other than 'Sharpaning,' they can return to the side menu.
 
-## 8.3 Use Case:Get Model
+***
 
-### Actors:
+### Use Case: Get Model
+
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is logged into the system.
 
-### Postconditions:
+**Postconditions:**
 
 * The user successfully entered the Get Model menu
 
 
-### Main Flow:
+**Main Flow:**
 
 1. The user registers or logs in to the system
 
@@ -840,28 +832,29 @@ kit.
 
 5. The user enters the Get Model menu
 
-### Alternate Flow:
+**Alternate Flow:**
 
-* If the user chooses an option other than 'Get Model,' they can return to the side menu
+* If the user chooses an option other than 'Get Model,' they can return to the side menu.
 
+***
 
-## 8.4 Use Case:Extract Model
+### Use Case: Extract Model
 
-### Actors:
+**Actors:**
 
 * Registered User
 
-### Preconditions:
+**Preconditions:**
 
 * The user is logged into the system.
 
 
-### Postconditions:
+**Postconditions:**
 
-* The user successfully entered the Extract Model menu
+* The user successfully entered the Extract Model menu.
 
 
-### Main Flow:
+**Main Flow:**
 
 1. The user registers or logs in to the system
 
@@ -873,9 +866,11 @@ kit.
 
 5. The user enters the Extract Model menu
 
-### Alternate Flow:
+**Alternate Flow:**
 
-* If the user chooses an option other than 'Extract Model,' they can return to the side menu
+* If the user chooses an option other than 'Extract Model,' they can return to the side menu.
+
+***
 
 # 6.Data Dictionary
 
