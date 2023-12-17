@@ -931,11 +931,18 @@ Language: User's preferred language. These are simplified data dictionary entrie
 
  
 
-Chapter | Representative -- | -- 1. Introduction | Aylin Akyol 2. Overview of Functional Requirements | Aylin Akyol 2.1 Detailed Description of Functional Requirements | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzioğlu 3 Non-Functional requirements | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzioğlu 4.1.1 Drawing use case diagrams. | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzioğlu 4.1.2 Description of Use Cases | Aylin Akyol,Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzioğlu 5 Functional Modeling (DFD) | Aylin Akyol,Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzioğlu 6 Drawing DFD diagrams | Aylin Akyol,Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzioğlu 7 Data Dictionary | Aylin Akyol,Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzioğlu 6. References and Resources | Aylin Akyol,Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzioğlu
-
-
-
-
+| Chapter | Representative |
+|---------|----------------|
+|1. Introduction | Aylin Akyol |
+|2. Overview of Functional Requirements | Aylin Akyol |
+|2.1 Detailed Description of Functional Requirements | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
+|3. Non-Functional requirements | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
+|4.1.1 Drawing use case diagrams. | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
+|4.1.2 Description of Use Cases | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
+|5. Functional Modeling (DFD) | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
+|6. Drawing DFD diagrams | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
+|7. Data Dictionary | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
+|8. References and Resources | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
 
 
 
