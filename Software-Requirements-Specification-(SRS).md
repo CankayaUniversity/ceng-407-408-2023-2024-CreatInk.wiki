@@ -873,49 +873,50 @@ If the user chooses an option other than 'Sharpaning,' they can return to the si
 
 # 6. Data Dictionary
 
-### User Description: Represents an individual registered in the system. Attributes: 
+## User Description:
+Represents an individual registered in the system. 
 
-UserID: Unique identifier for each user. 
+### Attributes: 
 
-Username: User's unique identifier for login.
+* UserID: Unique identifier for each user. 
+* Username: User's unique identifier for login.
+* Email: User's email address. 
+* Password: Encrypted user password. 
+* Role: Role assigned to the user (e.g., standard user, administrator). 
 
-Email: User's email address. 
+## Customer Description: 
+Represents a customer associated with a user account. 
 
-Password: Encrypted user password. 
+### Attributes: 
 
-Role: Role assigned to the user (e.g., standard user, administrator). 
+* CustomerID: Unique identifier for each customer. 
+* UserID: Foreign key referencing the User table. 
+* Name: Customer's name.
+* Contact Info: Customer's contact information (e.g., phone number, email). Address: Customer's address details. 
 
-Customer Description: Represents a customer associated with a user account. 
+## Event Description: 
+Represents an event scheduled on the user's calendar. 
 
-Attributes: 
+### Attributes: EventID: Unique identifier for each event.
 
-CustomerID: Unique identifier for each customer. 
+* UserID: Foreign key referencing the User table. 
+* Title: Title of the event. 
+* Date: Date of the event. Time: Time of the event.
+* Location: Location details of the event. 
 
-UserID: Foreign key referencing the User table. 
+## Settings Description: 
+Represents user-specific settings and preferences. 
 
-Name: Customer's name.
+### Attributes:
 
-ContactInfo: Customer's contact information (e.g., phone number, email). Address: Customer's address details. 
+* UserID: Foreign key referencing the User table. 
+* Theme: User's selected application theme. 
+* Notifications: User's notification preferences. 
 
-### Event Description: Represents an event scheduled on the user's calendar. Attributes: EventID: Unique identifier for each event.
+* Language: User's preferred language.
 
-UserID: Foreign key referencing the User table. 
 
-Title: Title of the event. 
-
-Date: Date of the event. Time: Time of the event.
-
-Location: Location details of the event. 
-
-### Settings Description: Represents user-specific settings and preferences. Attributes:
-
-UserID: Foreign key referencing the User table. 
-
-Theme: User's selected application theme. 
-
-Notifications: User's notification preferences. 
-
-Language: User's preferred language. These are simplified data dictionary entries. In a real-world scenario, you might need to include additional details, constraints, and relationships between tables. It's also important to document any data validation rules, formats, and units where applicable. The data dictionary serves as a reference for developers, ensuring a common understanding of the data used within the system.
+These are simplified data dictionary entries. In a real-world scenario, you might need to include additional details, constraints, and relationships between tables. It's also important to document any data validation rules, formats, and units where applicable. The data dictionary serves as a reference for developers, ensuring a common understanding of the data used within the system.
 
 
 
