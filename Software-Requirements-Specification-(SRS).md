@@ -267,8 +267,7 @@ These requirements serve as a foundation for further detailed specifications, he
 
 
 
-# 5.Use Case - UML
-## 5.1. Use cases
+# 5.Use Cases
 
 ### Use Case: Register
 
@@ -506,9 +505,9 @@ Personalize the information in their profile and see their own information.
 
 * Registered users can see and manage their own activities.
 
-### Main Flow:
+**Main Flow:**
 
-1.The user navigates to the "My Activities" section within the personal menu.
+1. The user navigates to the "My Activities" section within the personal menu.
 
 2. The system will show the page showing the user's activities.
 
