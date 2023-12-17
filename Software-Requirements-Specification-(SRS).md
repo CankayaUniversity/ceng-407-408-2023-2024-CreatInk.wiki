@@ -912,13 +912,9 @@ Represents user-specific settings and preferences.
 * UserID: Foreign key referencing the User table. 
 * Theme: User's selected application theme. 
 * Notifications: User's notification preferences. 
-
 * Language: User's preferred language.
 
-
 These are simplified data dictionary entries. In a real-world scenario, you might need to include additional details, constraints, and relationships between tables. It's also important to document any data validation rules, formats, and units where applicable. The data dictionary serves as a reference for developers, ensuring a common understanding of the data used within the system.
-
-
 
 # 7. Contributors
 
