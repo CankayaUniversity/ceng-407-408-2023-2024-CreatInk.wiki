@@ -932,8 +932,7 @@ These are simplified data dictionary entries. In a real-world scenario, you migh
 |8. References and Resources | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
 
 
-
-# 8. References and Resources:
+# 8. References and Resources
 
 1) https://en.wikipedia.org/wiki/Software_requirements_specification
 2) https://www.geeksforgeeks.org/software-requirement-specification-srs-format/
