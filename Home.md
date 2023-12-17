@@ -10,3 +10,8 @@ You can use the sidebar to navigate.
 * [**Çağdaş Terzi**](https://github.com/cagdasterzi) `202111409`
 * [**Rıfathan Taşlı**](https://github.com/Rifattasli) `201911062`
 * [**Yağan Soykan**](https://github.com/yagan9) `201911057`
+
+***
+
+## Project Web Page
+[CreatInk Web Page](https://creatink.my.canva.site/)
