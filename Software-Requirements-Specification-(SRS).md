@@ -91,7 +91,7 @@ Access to pre-existing drawing models for user convenience.
 
 Capability to extract applied drawing models.
 
-# 3.Funtional and Nonfunctional Requirements
+# 3. Functional and Nonfunctional Requirements
 
 ## 3.1 Register
 
