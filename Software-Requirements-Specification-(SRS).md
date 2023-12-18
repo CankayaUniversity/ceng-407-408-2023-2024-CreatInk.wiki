@@ -870,8 +870,18 @@ If the user chooses an option other than 'Sharpaning,' they can return to the si
 * If the user chooses an option other than 'Extract Model,' they can return to the side menu.
 
 ***
-
-# 6. Data Dictionary
+# 6. DFD Diagrams (level-0, level-1, level-2)
+## 6.1 DFD Diagram (level-0)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/17d2e831-a084-4663-a9a7-560749ab30d1.jpg)
+## 6.2 DFD Diagram (level-1)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/7770121d-d38e-4aa5-b007-322b817f01b2.jpg)
+## 6.3 DFD Diagram (level-2)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/38ae8545-18f7-4f97-8306-6cf647582a7e.jpg)
+## 6.4 DFD Diagram (Log-in, Entering page, Personal Menu, Import Photo or Blank Page)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/9ecb36e5-fff6-4b13-8415-e72d51e54d6d.jpg)
+## 6.5 DFD Diagram (Import Photo, Drawing Kit, Side-Menu, Pencil Kit, Needle Kit, Layers, Sharpening, Get Model-Extract Model)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/4ee8009e-4e49-40a3-8976-5388f138325c.jpg)
+# 7. Data Dictionary
 
 ## User Description:
 Represents an individual registered in the system. 
@@ -916,7 +926,7 @@ Represents user-specific settings and preferences.
 
 These are simplified data dictionary entries. In a real-world scenario, you might need to include additional details, constraints, and relationships between tables. It's also important to document any data validation rules, formats, and units where applicable. The data dictionary serves as a reference for developers, ensuring a common understanding of the data used within the system.
 
-# 7. Contributors
+# 8. Contributors
 
 | Chapter | Representative |
 |---------|----------------|
@@ -932,7 +942,7 @@ These are simplified data dictionary entries. In a real-world scenario, you migh
 |8. References and Resources | Aylin Akyol, Ali Çavuş, Rıfat Taşlı, Yağan Soykan, Çağdaş Terzi |
 
 
-# 8. References and Resources
+# 9. References and Resources
 
 1) https://en.wikipedia.org/wiki/Software_requirements_specification
 2) https://www.geeksforgeeks.org/software-requirement-specification-srs-format/
