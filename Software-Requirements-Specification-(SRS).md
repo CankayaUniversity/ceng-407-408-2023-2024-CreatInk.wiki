@@ -773,7 +773,7 @@ Personalize the information in their profile and see their own information.
 
 ***
 
-### Use Case: Sharpaning
+### Use Case: Sharpening
 
 **Actors:**
 
@@ -785,7 +785,7 @@ Personalize the information in their profile and see their own information.
 
 **Postconditions:**
 
-* The user successfully entered the sharpaning menu
+* The user successfully entered the sharpening menu
 
 **Main Flow:**
 
@@ -797,11 +797,11 @@ Personalize the information in their profile and see their own information.
 
 4. The user accesses the side menu from the drawing page
 
-5. The user enters the sharpaning menu
+5. The user enters the sharpening menu
 
 **Alternate Flow:** 
 
-If the user chooses an option other than 'Sharpaning,' they can return to the side menu.
+If the user chooses an option other than 'Sharpening,' they can return to the side menu.
 
 ***
 
