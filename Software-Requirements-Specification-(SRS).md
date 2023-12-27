@@ -268,7 +268,7 @@ These requirements serve as a foundation for further detailed specifications, he
 
 
 # 5. Use Cases
-![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/d96a1024-39e5-439f-b2c2-ce2c62b26b19.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/78a957d0-6414-4c95-8f18-938e622e5c99.jpg)
 
 ### Use Case: Register
 
@@ -873,15 +873,15 @@ If the user chooses an option other than 'Sharpaning,' they can return to the si
 ***
 # 6. DFD Diagrams (level-0, level-1, level-2)
 ## 6.1 DFD Diagram (level-0)
-![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/17d2e831-a084-4663-a9a7-560749ab30d1.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/6022ae99-2e30-44a8-9bae-3ca2eda8d5aa.jpg)
 ## 6.2 DFD Diagram (level-1)
-![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/7770121d-d38e-4aa5-b007-322b817f01b2.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/6e95d1b5-61dd-4762-b0da-e38c3282ca0e.jpg)
 ## 6.3 DFD Diagram (level-2)
-![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/38ae8545-18f7-4f97-8306-6cf647582a7e.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/a064cbb7-18e2-4e2f-8014-1a0be96ba05b.jpg)
 ## 6.4 DFD Diagram (Log-in, Entering page, Personal Menu, Import Photo or Blank Page)
-![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/9ecb36e5-fff6-4b13-8415-e72d51e54d6d.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/57cb57e4-a27e-4da5-a955-20d27c59efb0.jpg)
 ## 6.5 DFD Diagram (Import Photo, Drawing Kit, Side-Menu, Pencil Kit, Needle Kit, Layers, Sharpening, Get Model-Extract Model)
-![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/4ee8009e-4e49-40a3-8976-5388f138325c.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/4fc2bcb3-9330-407e-8f39-ead277177f8f.jpg)
 # 7. Data Dictionary
 
 ## User Description:
