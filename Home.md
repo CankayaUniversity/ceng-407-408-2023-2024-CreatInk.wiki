@@ -1,6 +1,6 @@
 # **Welcome to the CreatInk wiki!**
 
-You can use the sidebar to navigate.
+**You can use the sidebar to navigate.**
 
 ***
 
