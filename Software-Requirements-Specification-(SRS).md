@@ -266,7 +266,7 @@ These requirements serve as a foundation for further detailed specifications, he
 
 
 # 5. Use Cases
-![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/78a957d0-6414-4c95-8f18-938e622e5c99.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Diagrams-Use%20Cases.drawio.png)
 
 ### Use Case: Register
 
