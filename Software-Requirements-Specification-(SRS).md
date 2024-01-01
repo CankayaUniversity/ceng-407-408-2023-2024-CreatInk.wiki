@@ -1,5 +1,3 @@
-# System Requirements Specification (SRS) for CreatInk
-
 # 1. Introduction
 
 Welcome to the System Requirements Specification (SRS) for CreatINK, a comprehensive and user-friendly platform designed to provide a seamless experience for users. This document outlines the essential features and functionalities of the application, ensuring a clear understanding of its capabilities.
