@@ -24,7 +24,7 @@ Registered users can securely log in to access their accounts.
 
 Upon successful login, users are directed to the main page.
 
-## 2.4 Kimlik Doğrulama (Identity Verification)
+## 2.4 Identity Verification
 
 A secure identity verification process ensures the authenticity of user accounts.
 
@@ -40,7 +40,7 @@ Users can upload and manage their photos or open a blank page within the applica
 
 A dedicated space for users to personalize their profiles and view their information.
 
-## 2.6.2 Yaptıklarım (My Activities)
+## 2.6.2 My Activities
 
 Users can track and manage their activities within the application.
 
@@ -66,26 +66,26 @@ An option for users to securely log out of their accounts.
 
 A drawing tool with a variety of pencil options for creative expression.
 
-## 2.7.2 İğne Kiti (Needle Kit)
+## 2.7.2 Needle Kit
 
 A toolset for precise and intricate drawing capabilities.
 
 # 2.8 Side Menu
 
-## 2.8.1 Katmanlar (Layers)
+## 2.8.1 Layers
 
 Users can manage and organize drawing layers effectively.
 
-## 2.8.2 Netleştir (Sharpen)
+## 2.8.2 Sharpen
 
 A feature to enhance the clarity and precision of drawings.
 
 
-## 2.9.1 Modeli Al (Get Model)
+## 2.9.1 Get Model
 
 Access to pre-existing drawing models for user convenience.
 
-## 2.9.2 Modeli Çıkar (Extract Model)
+## 2.9.2 Extract Model
 
 Capability to extract applied drawing models.
 
@@ -123,7 +123,7 @@ Capability to extract applied drawing models.
 
 
 
-## 3.3 Kimlik Doğrulama (Identity Verification)
+## 3.3 Identity Verification
 
 **Functional Requirements:**
 
@@ -201,7 +201,7 @@ Capability to extract applied drawing models.
 
 ## 3.7 View Side Menu
 
-### 3.7.1 Katman oluştur (Create Layers)
+### 3.7.1 Create Layers
 
 **Functional Requirements:**
 
@@ -215,7 +215,7 @@ Capability to extract applied drawing models.
 
 * The system should support a minimum of 10 layers per drawing.
 
-## 3.8 Modeli Al (Get Model)
+## 3.8 Get Model
 
 **Functional Requirements:**
 
