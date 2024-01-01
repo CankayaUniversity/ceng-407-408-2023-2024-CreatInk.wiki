@@ -15,5 +15,30 @@ The main goal of this project is to develop an application that tattoo artists c
 # 3. System Design
 
 ## 3.1 Architectural Design
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Class%20-%20Architectural.drawio.png)
+
 ## 3.2 Class Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Class%20Diagram.drawio.png)
 ## 3.3 System Modeling
+### Login Sequence Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Login%20Sequence.drawio.png)
+### Register Sequence Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Register%20Sequence.drawio.png)
+### Login and Register Activity Diagrams
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Login-Register%20Activity.drawio.png)
+### Drawing Page Sequence Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Drawing%20Page%20Sequence.drawio.png)
+### Drawing Page Activity Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Drawing%20Page%20Activity.drawio.png)
+### Drawing Side Menu Activity Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Drawing%20Side%20Menu%20Activity.drawio.png)
+### Drawing Side Menu Sequence Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Drawing%20Side%20Menu%20Sequence.drawio.png)
+### Personal Menu Activity Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Personal%20Menu%20Activity.drawio.png)
+### Personal Menu Sequence Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Personal%20Menu%20Sequence.drawio.png)
+
+
+
+
