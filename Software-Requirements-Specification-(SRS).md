@@ -342,7 +342,7 @@ These requirements serve as a foundation for further detailed specifications, he
 
 ***
 
-### Use Case: Entering Page
+### Use Case: View Entering Page
 
 **Actors:**
 
@@ -368,7 +368,7 @@ These requirements serve as a foundation for further detailed specifications, he
 
 ***
 
-### Use Case: Authentication
+### Use Case: Use Authentication
 
 **Actors:**
 
@@ -393,7 +393,7 @@ If the credentials are valid: The system generates a new authentication token. T
 
 ***
 
-### Use Case: Creating new project
+### Use Case: Create new project
 
 **Actors:**
 
@@ -624,7 +624,7 @@ Personalize the information in their profile and see their own information.
 
 ***
 
-### Use Case: Logging Out
+### Use Case: Log Out
 
 **Actors:**
 
@@ -739,7 +739,7 @@ Personalize the information in their profile and see their own information.
 
 ***
 
-### Use Case: Creating Layers
+### Use Case: Create New Layer
 
 **Actors:**
 
@@ -771,7 +771,7 @@ Personalize the information in their profile and see their own information.
 
 ***
 
-### Use Case: Sharpening
+### Use Case: Use Sharpening Kit
 
 **Actors:**
 
