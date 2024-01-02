@@ -16,7 +16,7 @@ The main goal of this project is to develop an application that tattoo artists c
 
 ## 3.1 Architectural Design
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Class%20-%20Architectural.drawio.png)
-Users can log into the application through the user server. They can access the Personal menu settings, drawing page, and drawing side menu. Necessary data is fetched from the database through APIs.
+\Users can log into the application through the user server. They can access the Personal menu settings, drawing page, and drawing side menu. Necessary data is fetched from the database through APIs.
 
 ## 3.2 Class Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Class%20Diagram.drawio.png)
