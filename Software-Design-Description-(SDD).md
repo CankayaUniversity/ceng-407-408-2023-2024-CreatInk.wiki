@@ -16,28 +16,39 @@ The main goal of this project is to develop an application that tattoo artists c
 
 ## 3.1 Architectural Design
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Class%20-%20Architectural.drawio.png)
+Users can log into the application through the user server. They can access the Personal menu settings, drawing page, and drawing side menu. Necessary data is fetched from the database through APIs.
 
 ## 3.2 Class Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Class%20Diagram.drawio.png)
+The Register class is designed for user registration, updating user passwords, accessing account user information, setting up calendar appointments, creating new pages related to Drawing Page under the account, saving actions performed on these pages, and enabling the necessary tools for drawing through the Drawing Side Menu associated with the Drawing Page.
 ## 3.3 System Modeling
 ### Login Sequence Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Login%20Sequence.drawio.png)
+Upon user login, the system verifies if the entered information is correct. If accurate, the user gains access to the main page.
 ### Register Sequence Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Register%20Sequence.drawio.png)
+To register, the user enters the required information into the system and is prompted to verify their account. After successful verification, they can log in and access the main menu.
 ### Login and Register Activity Diagrams
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Login-Register%20Activity.drawio.png)
+If a user attempts to log in, if successful, they are directed to the main page; otherwise, they are redirected to the registration page. After registering, they log in again. If the information is correct, they are directed to the main page.
 ### Drawing Page Sequence Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Drawing%20Page%20Sequence.drawio.png)
+The user selects a page for drawing or uploads an image. The items added are sent to the server and then directed to the Database for storage. The user resumes from where they left off in their next login.
 ### Drawing Page Activity Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Drawing%20Page%20Activity.drawio.png)
+The user either opens a blank page or loads an image they wish to work on. After completing their work, the data is sent from the system to the database, and the user continues from where they left off in their next login using the data retrieved from the database.
 ### Drawing Side Menu Activity Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Drawing%20Side%20Menu%20Activity.drawio.png)
+Through the Side Menu, the user can select a photo, sharpen the chosen photo, add layers, remove tattoo models from the photo, or convert the photo into a tattoo model. Alternatively, they can select a kit - either needle or pencil - and find tools to manipulate the design.
 ### Drawing Side Menu Sequence Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Drawing%20Side%20Menu%20Sequence.drawio.png)
+The user interacts with the interface by selecting a photo or kit. Then, they can use functions like drawing, extracting model, sharpening image, getting models, or adding layers. The user saves their work on the server to the database and can continue from where they left off in subsequent sessions.
 ### Personal Menu Activity Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Personal%20Menu%20Activity.drawio.png)
+The user can view and edit their data, customer data, work, or appointment calendar. They can edit application and profile settings or save changes and log out of the application.
 ### Personal Menu Sequence Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/Use%20Case%20UML-Personal%20Menu%20Sequence.drawio.png)
+ Within the user menu, the user can edit personal information, their work, or customer information. They can manage appointments, modify application settings from preferences, or log out. The interface conveys these commands to the server, which performs the necessary records on the database.
 
 
 
