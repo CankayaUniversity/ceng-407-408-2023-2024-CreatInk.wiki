@@ -51,5 +51,7 @@ The user can view and edit their data, customer data, work, or appointment calen
  Within the user menu, the user can edit personal information, their work, or customer information. They can manage appointments, modify application settings from preferences, or log out. The interface conveys these commands to the server, which performs the necessary records on the database.
 
 
+## 3.4 Screens
+
 
 
