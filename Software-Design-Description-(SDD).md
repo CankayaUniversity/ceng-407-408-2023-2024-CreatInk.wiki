@@ -52,7 +52,16 @@ The user can view and edit their data, customer data, work, or appointment calen
 
 
 ## 3.4 Screens
-###Login Page
-![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/image.png)
+### Login Page
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/image.png)  
+### Register Page
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/image2.png)  
+### Main Page And Side Menu
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/image3.png)  
+### Drawing Page
+![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/image4.png)  
+
+
+
 
 
