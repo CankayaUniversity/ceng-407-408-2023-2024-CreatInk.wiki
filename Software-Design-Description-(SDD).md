@@ -53,12 +53,20 @@ The user can view and edit their data, customer data, work, or appointment calen
 
 ## 3.4 Screens
 ### Login Page
+Users can log in to the application through the login page with their username and password information. Additionally, by using the "Remember Me" button, they can make their next logins more convenient.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/image.png)  
 ### Register Page
+On the registration page, users can sign up with their username, email address, phone number, and password.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/image2.png)  
 ### Main Page And Side Menu
+On the main page, users can access options such as Personal Info, Collections, Customers, Calendar, and Settings, or log out of the application using the "Log Out" option.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/image3.png)  
 ### Drawing Page
+On the Drawing Page, users can choose their preferred drawing style with options such as the pencil kit or needle kit. Additionally, they can edit their designs using options like Layers, Import Photo, Get Model, Extract Model, and Sharpen.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/blob/main/wiki_images/image4.png)  
 
 
