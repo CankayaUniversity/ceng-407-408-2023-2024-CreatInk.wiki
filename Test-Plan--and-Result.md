@@ -134,47 +134,320 @@ Describe the general rule to use to decide when a test case passes and when it f
 | EM.GM.01         |              | Medium   | After selecting Get Model, the user can access pre-existing drawing models.                   |
 | EM.EXTRMDL.01    |              | Medium   | After selecting Extract Model, the user can extract applied drawing models.                   |
 
-## 9. Test Procedures
+## 9. Detailed Test Cases
 
-### 9.1 Introduction
+### 9.1 GUI.LGN_BTN.01
 
-#### 9.1.1 Purpose
+| TC_ID            | GUI.LGN_BTN.01                                               |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Enter a valid admin user id and password                     |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 5 Minutes                                                    |
+| Dependency       | The application is executed.                                 |
+| Setup            | The application should be installed on the computer.         |
+| Procedure        | [A01] Go to login page. [A02] Enter a valid username. [A03] Enter the valid password for this user [A04] Click on the “Login” button. [V01] Observe that the login is successful and the main page appears |
+| Cleanup          | Go back to the previous page                                 |
 
-The purpose of this document is to provide a detailed description of test cases, test data, test inputs, and expected results for testing the CreatInk application.
+### 9.2 GUI.LGN_BTN.02
 
-#### 9.1.2 Scope
+| TC_ID            | GUI.LGN_BTN.02                                               |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Show an error message when the user enters an invalid username or password. |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | The application is executed.                                 |
+| Setup            | The application should be installed on the computer.         |
+| Procedure        | [A01] Go to login page. [A02] Enter an invalid username. [A03] Enter the invalid password for this user. [A04] Click on the “Login” button. [V01] Observe that the error message is shown on the screen. |
+| Cleanup          | Go back to the previous page                                 |
 
-The scope of this document includes functional and non-functional test cases for the CreatInk application.
+### 9.3 GUI.RGSTR_BTN.01
 
-### 9.2 Test Procedures
+| TC_ID            | GUI.RGSTR_BTN.01                                             |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Enter a unique username, email, and password. Save the user to the database. |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 5 Minutes                                                    |
+| Dependency       | Selecting the “Register” button which occurs in the main menu.|
+| Setup            | The application should be installed on the computer.         |
+| Procedure        | [A01] Go to the register page. [A02] Enter a valid username for this user. [A03] Enter a valid password for this user. [A04] Click on the “Register” button. [V01] Observe that the register is successful and the main page appears. |
+| Cleanup          | Go back to the previous page                                 |
 
-| TC ID            | Procedure Description                                                                                                                                                                                                                       |
-|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI.LGN_BTN.01   | **Objective:** Verify successful login with valid credentials. **Precondition:** User is on the login page. **Procedure:** [A01] Enter a valid user ID and password. [A02] Click the login button. [V01] Observe successful login. |
-| GUI.LGN_BTN.02   | **Objective:** Verify error message with invalid credentials. **Precondition:** User is on the login page. **Procedure:** [A01] Enter an invalid user ID and password. [A02] Click the login button. [V01] Observe error message. |
-| GUI.RGSTR_BTN.01 | **Objective:** Verify successful registration with unique credentials. **Precondition:** User is on the registration page. **Procedure:** [A01] Enter a unique username, email, and password. [A02] Click the register button. [V01] Observe successful registration. |
-| GUI.RGSTR_BTN.02 | **Objective:** Verify error message with non-unique credentials. **Precondition:** User is on the registration page. **Procedure:** [A01] Enter a non-unique username, email, and password. [A02] Click the register button. [V01] Observe error message. |
-| GUI.RMBC.01      | **Objective:** Verify the remember me function. **Precondition:** User is on the login page. **Procedure:** [A01] Click the remember me box. [A02] Enter valid user ID and password. [A03] Click the login button. [V01] Observe that user information is saved. |
-| GUI.DRWP_BTN.01  | **Objective:** Verify navigation to drawing page. **Precondition:** User is on the main page. **Procedure:** [A01] Click the drawing page button. [V01] Observe that the user is navigated to the drawing page. |
-| GUI.SM_PNL.01    | **Objective:** Verify side menu display. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click the side menu button. [V01] Observe that the side menu is displayed. |
-| GUI.PI_BTN.01    | **Objective:** Verify personal info display. **Precondition:** User is on the main page. **Procedure:** [A01] Click the personal info button. [V01] Observe that personal info is displayed. |
-| GUI.CLLCTS_BTN.01| **Objective:** Verify collections display. **Precondition:** User is on the main page. **Procedure:** [A01] Click the collections button. [V01] Observe that collections are displayed. |
-| GUI.CSTMR_BTN.01 | **Objective
-| GUI.CSTMR_BTN.01 | **Objective:** Verify customers display. **Precondition:** User is on the main page. **Procedure:** [A01] Click the customers button. [V01] Observe that customers are displayed. |
-| GUI.CLNDR_BTN.01 | **Objective:** Verify calendar display. **Precondition:** User is on the main page. **Procedure:** [A01] Click the calendar button. [V01] Observe that the calendar is displayed. |
-| GUI.STNGS_BTN.01 | **Objective:** Verify settings display. **Precondition:** User is on the main page. **Procedure:** [A01] Click the settings button. [V01] Observe that the settings are displayed. |
-| GUI.LGO_BTN.01   | **Objective:** Verify successful logout. **Precondition:** User is logged in. **Procedure:** [A01] Click the logout button. [V01] Observe that the user is logged out and navigated to the login page. |
-| DM.PK.01         | **Objective:** Verify pencil kit display. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click the pencil kit button. [V01] Observe that the pencil kit panel is displayed. |
-| DM.PK.02         | **Objective:** Verify pencil type change. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click the pencil kit button. [A02] Select type, color, and size. [V01] Observe that the pencil type changes accordingly. |
-| DM.NK.01         | **Objective:** Verify needle kit display. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click the needle kit button. [V01] Observe that the needle kit panel is displayed. |
-| DM.NK.02         | **Objective:** Verify needle type change. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click the needle kit button. [A02] Select type, color, and size. [V01] Observe that the needle type changes accordingly. |
-| DM.TD.01         | **Objective:** Verify tattoo design functionality. **Precondition:** User is on the drawing page. **Procedure:** [A01] Select a kit. [A02] Draw using the kit. [V01] Observe that the drawing appears on the screen. |
-| EM.IP.01         | **Objective:** Verify photo selection from gallery. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click import photo. [A02] Select a photo from the gallery. [V01] Observe that the photo is selected successfully. |
-| EM.IP.02         | **Objective:** Verify photo upload to blank page. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click import photo. [A02] Select a photo from the gallery. [V01] Observe that the photo is uploaded successfully. |
-| EM.LYR.01        | **Objective:** Verify layer management functionality. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click editing mode. [A02] Click layers. [A03] Manage and organize layers. [V01] Observe that the user can manage and organize layers successfully. |
-| EM.SHRP.01       | **Objective:** Verify sharpening functionality. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click editing mode. [A02] Click sharpen. [V01] Observe that the drawing is sharpened successfully. |
-| EM.GM.01         | **Objective:** Verify access to pre-existing models. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click editing mode. [A02] Click get model. [V01] Observe that pre-existing models are accessed successfully. |
-| EM.EXTRMDL.01    | **Objective:** Verify model extraction functionality. **Precondition:** User is on the drawing page. **Procedure:** [A01] Click editing mode. [A02] Click extract model. [V01] Observe that the model is extracted successfully. |
+### 9.4 GUI.RGSTR_BTN.02
+
+| TC_ID            | GUI.RGSTR_BTN.02                                             |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Determine if the username and email are unique or not.       |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 2 Minutes                                                    |
+| Dependency       | Selecting the “Register” button which occurs in the main menu.|
+| Setup            | The application should be installed on the computer.         |
+| Procedure        | [A01] Go to the register page. [A02] Enter a non-unique username for this user. [A03] Enter a non-unique email for this user. [A04] Click on the “Register” button. [V01] Observe that the error message is shown on the screen. |
+| Cleanup          | Go back to the previous page                                 |
+
+### 9.5 GUI.RMBC.01
+
+| TC_ID            | GUI.RMBC.01                                                  |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Remember the last user data and show it when the login page occurs. |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | Selecting the “Remember Me” button which occurs in the main menu.|
+| Setup            | The user has to be registered and logged in before.          |
+| Procedure        | [A01] Go to the login page. [A02] Click on the “Remember Me” button. [V01] Set a tick in the Remember Me Box. |
+| Cleanup          | Delete the tick in the Remember Me Box                       |
+
+### 9.6 GUI.DRWP_BTN.01
+
+| TC_ID            | GUI.DRWP_BTN.01                                              |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user enter the drawing page.                         |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | Selecting the “Drawing Page” button which occurs in the main menu.|
+| Setup            | The user has to be logged in.                                |
+| Procedure        | [A01] Go to the main page. [A02] Click on the “Drawing Page” button. [V01] Observe that the drawing page is opened. |
+| Cleanup          | Don’t go to the drawing page                                 |
+
+### 9.7 GUI.SM_PNL.01
+
+| TC_ID            | GUI.SM_PNL.01                                                |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user open the side menu on the main page.            |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | Selecting the “Side Menu” button which occurs on the main page.|
+| Setup            | The user has to be logged in.                                |
+| Procedure        | [A01] Go to the main page. [A02] Click on the “Side Menu” button. [V01] Observe that the side menu appears. |
+| Cleanup          | Don’t open the side menu                                     |
+
+### 9.8 GUI.PI_BTN.01
+
+| TC_ID            | GUI.PI_BTN.01                                                |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user enter the Personal Info page.                   |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | Selecting the “Personal Info” button which occurs in the side menu.|
+| Setup            | The user has to open the side menu.                          |
+| Procedure        | [A01] Go to the main page. [A02] Click on the “Side menu” button. [A03] Click on the “Personal Info” button. [V01] Observe that the personal info appears. |
+| Cleanup          | Don’t go to the Personal Info page                           |
+
+### 9.9 GUI.CLLCTS_BTN.01
+
+| TC_ID            | GUI.CLLCTS_BTN.01                                            |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user enter the Collections page.                     |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | Selecting the “Collections” button which occurs in the side menu.|
+| Setup            | The user has to open the side menu.                          |
+| Procedure        | [A01] Go to the main page. [A02] Click on the “Side menu” button. [A03] Click on the “Collections” button. [V01] Observe that the collections appear. |
+| Cleanup          | Don’t go to the Collections page                             |
+
+### 9.10 GUI.CSTMR_BTN.01
+
+| TC_ID            | GUI.CSTMR_BTN.01                                             |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user enter the Customers page.                       |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | Selecting the “Customers” button which occurs in the side menu.|
+| Setup            | The user has to open the side menu.                          |
+| Procedure        | [A01] Go to the main page. [A02] Click on the “Side menu” button. [A03] Click on the “Customers” button. [V01] Observe that the customers appear. |
+| Cleanup          | Don’t go to the Customers page                               |
+
+### 9.11 GUI.CLNDR_BTN.01
+
+| TC_ID            | GUI.CLNDR_BTN.01                                             |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user enter the Calendar page.                        |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | Selecting the “Calendar” button which occurs in the side menu.|
+| Setup            | The user has to open the side menu.                          |
+| Procedure        | [A01] Go to the main page. [A02] Click on the “Side menu” button. [A03] Click on the “Calendar” button. [V01] Observe that the calendar appears. |
+| Cleanup          | Don’t go to the Calendar page                                |
+
+### 9.12 GUI.STNGS_BTN.01
+
+| TC_ID            | GUI.STNGS_BTN.01                                             |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user enter the Settings.                             |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | Selecting the “Settings” button which occurs in the side menu.|
+| Setup            | The user has to open the side menu.                          |
+| Procedure        | [A01] Go to the main page. [A02] Click on the “Side menu” button. [A03] Click on the “Settings” button. [V01] Observe that the settings appear. |
+| Cleanup          | Don’t go to the Settings                                     |
+
+### 9.13 GUI.LGO_BTN.01
+
+| TC_ID            | GUI.LGO_BTN.01                                               |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user log out from the application.                   |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | Selecting the “Log out” button which occurs in the side menu.|
+| Setup            | The user has to open the side menu.                          |
+| Procedure        | [A01] Go to the main page. [A02] Click on the “Side menu” button. [A03] Click on the “Log out” button. [V01] Observe that the user has logged out successfully. |
+| Cleanup          | Go back to the main page                                     |
+
+### 9.14 DM.PK.01
+
+| TC_ID            | DM.PK.01                                                     |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user open the Pencil Kit.                            |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 2 Minutes                                                    |
+| Dependency       | Selecting the “Pencil Kit” button which occurs in the Drawing Page.|
+| Setup            | The user has to be on the drawing page.                      |
+| Procedure        | [A01] Go to the drawing page. [A02] Click on the “Pencil Kit” button. [V01] Observe that the pencil kit appears. |
+| Cleanup          | Don’t open the Pencil Kit                                    |
+
+### 9.15 DM.PK.02
+
+| TC_ID            | DM.PK.02                                                     |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Selecting type, color, and size in the pencil.               |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 2 Minutes                                                    |
+| Dependency       | Selecting the “Pencil Kit” button which occurs in the Drawing Page.|
+| Setup            | The user has to be on the drawing page.                      |
+| Procedure        | [A01] Go to the drawing page. [A02] Click on the “Pencil Kit” button. [A03] Select the type. [A04] Select the color. [A05] Select the size. [V01] Observe that the pencil changes according to the user’s selections. |
+| Cleanup          | Go back to the opening of the pencil kit                     |
+
+### 9.16 DM.NK.01
+
+| TC_ID            | DM.NK.01                                                     |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user open the Needle Kit.                            |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 2 Minutes                                                    |
+| Dependency       | Selecting the “Needle Kit” button which occurs in the Drawing Page.|
+| Setup            | The user has to be on the drawing page.                      |
+| Procedure        | [A01] Go to the drawing page. [A02] Click on the “Needle Kit” button. [V01] Observe that the needle kit appears. |
+| Cleanup          | Don’t open the Needle Kit                                    |
+
+### 9.17 DM.NK.02
+
+| TC_ID            | DM.NK.02                                                     |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Selecting type, color, and size in the needle.               |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 2 Minutes                                                    |
+| Dependency       | Selecting the “Needle Kit” button which occurs in the Drawing Page.|
+| Setup            | The user has to be on the drawing page.                      |
+| Procedure        | [A01] Go to the drawing page. [A02] Click on the “Needle Kit” button. [A03] Select the type. [A04] Select the color. [A05] Select the size. [V01] Observe that the needle changes according to the user’s selections. |
+| Cleanup          | Go back to the opening of the needle kit                     |
+
+### 9.18 DM.TD.01
+
+| TC_ID            | DM.TD.01                                                     |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Let the user draw and design a tattoo.                       |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 2 Minutes                                                    |
+| Dependency       | Select a kit on the blank page.                              |
+| Setup            | The user has to be on the drawing page.                      |
+| Procedure        | [A01] Go to the drawing page. [A02] Set a kit to draw. [A03] Draw using the touch screen. [V01] Observe that the user can draw on the screen. |
+| Cleanup          | Set an error message                                         |
+
+### 9.19 EM.IP.01
+
+| TC_ID            | EM.IP.01                                                     |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Selects a photo from the gallery.                            |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 2 Minutes                                                    |
+| Dependency       | The user should allow the application to enter the gallery.  |
+| Setup            | Selecting Import Photo on the drawing page.                  |
+| Procedure        | [A01] Go to the drawing page. [A02] Click Import Photo. [A03] Let the application enter the gallery. [A04] Select the photo which is going to be imported. [V01] Observe that the user can pick the photo successfully. |
+| Cleanup          | Go back to the drawing page                                  |
+
+### 9.20 EM.IP.02
+
+| TC_ID            | EM.IP.02                                                     |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Upload photo to a blank page.                                |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 2 Minutes                                                    |
+| Dependency       | The user should select a photo from the gallery.             |
+| Setup            | Selecting Import Photo on the drawing page.                  |
+| Procedure        | [A01] Go to the drawing page. [A02] Click Import Photo. [A03] Let the application enter the gallery. [A04] Select the photo which is going to be imported. [V01] Observe that the user can upload the photo successfully. |
+| Cleanup          | Go back to the drawing page                                  |
+
+### 9.21 EM.LYR.01
+
+| TC_ID            | EM.LYR.01                                                    |
+|------------------|--------------------------------------------------------------|
+| Purpose          | User can manage and organize drawing layers.                |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | The user should select “Layers” from Editing Mode.           |
+| Setup            | The user should set up some layers to manage and work on them.|
+| Procedure        | [A01] Go to the drawing page. [A02] Click Editing mode. [A03] Click layers. [A04] Manage and edit layers as the user wishes. [V01] Observe that the user can edit layers successfully. |
+| Cleanup          | Go back to editing mode                                      |
+
+### 9.22 EM.SHRP.01
+
+| TC_ID            | EM.SHRP.01                                                   |
+|------------------|--------------------------------------------------------------|
+| Purpose          | Sharpen, enhance the clarity and precision of drawings that the user selects. |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | The user should select “Sharpen” from Editing Mode.          |
+| Setup            | The user should select a drawing or photo.                   |
+| Procedure        | [A01] Go to the drawing page. [A02] Click Editing mode. [A03] Click Sharpen. [V01] Observe that the user can sharpen the photo successfully. |
+| Cleanup          | Go back to editing mode                                      |
+
+### 9.23 EM.GM.01
+
+| TC_ID            | EM.GM.01                                                     |
+|------------------|--------------------------------------------------------------|
+| Purpose          | The user can access pre-existing models.                     |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | The user should select “Get Model” from Editing Mode.        |
+| Setup            | The user should open Editing Mode.                           |
+| Procedure        | [A01] Go to the drawing page. [A02] Click Editing mode. [A03] Click Get Model. [V01] Observe that the user can get models successfully. |
+| Cleanup          | Go back to editing mode                                      |
+
+### 9.24 EM.EXTRCMDL.01
+
+| TC_ID            | EM.EXTRCMDL.01                                               |
+|------------------|--------------------------------------------------------------|
+| Purpose          | The user can utilize the capabilities to extract applied drawing models. |
+| Requirements     | 3.1                                                          |
+| Priority         | High                                                         |
+| Estimated Time   | 1 Minute                                                     |
+| Dependency       | The user should select “Extract Model” from Editing Mode.    |
+| Setup            | The user should open Editing Mode.                           |
+| Procedure        | [A01] Go to the drawing page. [A02] Click Editing mode. [A03] Click Extract Model. [V01] Observe that the user can extract models successfully. |
+| Cleanup          | Go back to editing mode                                      |
+
 
 ## 10. Test Results
 
