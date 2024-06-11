@@ -17,6 +17,6 @@
 [CreatInk Web Page](https://creatink.my.canva.site/)
 
 ## Project Report
-[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-CreatInk/files/13844570/17528_Ali__AVU__CreatInk_Project_Report_294250_1933435838.1.pdf)
+[Project Report](https://github.com/user-attachments/files/15517062/Ceng.408.CreatINK.Report.pdf)
 
 
