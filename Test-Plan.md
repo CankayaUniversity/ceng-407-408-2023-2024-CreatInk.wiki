@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1Wuz2u9tKzpilLJqlvvPlzPGAhpr3acR9kMsezrLZzhc/edit
+[Test Plan.docx](https://github.com/user-attachments/files/15794555/Tesst.Plan.docx)
