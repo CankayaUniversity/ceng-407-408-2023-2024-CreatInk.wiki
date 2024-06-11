@@ -19,6 +19,9 @@
 ## Project Demo Link
 [YouTube](https://www.youtube.com/watch?v=GTLoP7QvCvc)
 
+## Project Presentation
+[CREATINK_Presentation.pdf](https://github.com/user-attachments/files/15794685/CREATINK_Presentation.pdf)
+
 ## Project Report
 [Project Report](https://github.com/user-attachments/files/15517062/Ceng.408.CreatINK.Report.pdf)
 
